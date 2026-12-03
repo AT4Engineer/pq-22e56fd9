@@ -5,62 +5,62 @@
       {
         "strike": 60.0,
         "contract": "UPRO261218C00060000",
-        "bid": 66.4,
+        "bid": 65.7,
         "ask": 68.8,
         "last": 68.61,
         "iv": 2.2813,
         "oi": 35.0,
         "volume": 14.0,
         "last_trade_et": "2026-12-02 12:52 ET",
-        "mid": 67.6
+        "mid": 67.25
       },
       {
         "strike": 80.0,
         "contract": "UPRO261218C00080000",
-        "bid": 46.5,
-        "ask": 48.1,
+        "bid": 47.1,
+        "ask": 48.7,
         "last": 47.9,
-        "iv": 1.1895,
+        "iv": 0.9961,
         "oi": 27.0,
         "volume": 2.0,
         "last_trade_et": "2026-12-01 14:32 ET",
-        "mid": 47.3
+        "mid": 47.9
       },
       {
         "strike": 85.0,
         "contract": "UPRO261218C00085000",
-        "bid": 40.5,
+        "bid": 40.8,
         "ask": 43.8,
         "last": 29.0,
         "iv": 1.355,
         "oi": 5.0,
         "volume": 13.0,
         "last_trade_et": "2026-11-20 12:09 ET",
-        "mid": 42.15
+        "mid": 42.3
       },
       {
         "strike": 90.0,
         "contract": "UPRO261218C00090000",
-        "bid": 36.6,
+        "bid": 35.9,
         "ask": 39.1,
         "last": 37.9,
-        "iv": 0.6914,
+        "iv": 1.2837,
         "oi": 30.0,
         "volume": 16.0,
         "last_trade_et": "2026-12-02 11:29 ET",
-        "mid": 37.85
+        "mid": 37.5
       },
       {
         "strike": 95.0,
         "contract": "UPRO261218C00095000",
-        "bid": 31.6,
+        "bid": 31.4,
         "ask": 34.2,
         "last": 18.01,
-        "iv": 0.6641,
+        "iv": 1.1509,
         "oi": 5.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-20 15:19 ET",
-        "mid": 32.9
+        "mid": 32.8
       },
       {
         "strike": 100.0,
@@ -101,50 +101,50 @@
       {
         "strike": 105.0,
         "contract": "UPRO261218C00105000",
-        "bid": 22.4,
+        "bid": 21.2,
         "ask": 24.5,
         "last": 23.7,
-        "iv": 0.6826,
+        "iv": 0.9038,
         "oi": 17.0,
         "volume": 1.0,
         "last_trade_et": "2026-12-01 15:41 ET",
-        "mid": 23.45
+        "mid": 22.85
       },
       {
         "strike": 107.0,
         "contract": "UPRO261218C00107000",
-        "bid": 19.2,
+        "bid": 19.3,
         "ask": 22.6,
         "last": 18.0,
         "iv": 0.8594,
         "oi": 11.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-23 10:20 ET",
-        "mid": 20.9
+        "mid": 20.95
       },
       {
         "strike": 108.0,
         "contract": "UPRO261218C00108000",
-        "bid": 19.4,
+        "bid": 18.4,
         "ask": 21.6,
         "last": 15.8,
-        "iv": 0.6182,
+        "iv": 0.8284,
         "oi": 22.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-27 09:34 ET",
-        "mid": 20.5
+        "mid": 20.0
       },
       {
         "strike": 109.0,
         "contract": "UPRO261218C00109000",
-        "bid": 17.4,
+        "bid": 17.5,
         "ask": 20.8,
         "last": 21.3,
         "iv": 0.8291,
         "oi": 2.0,
         "volume": 1.0,
         "last_trade_et": "2026-12-02 10:20 ET",
-        "mid": 19.1
+        "mid": 19.15
       },
       {
         "strike": 110.0,
@@ -161,38 +161,38 @@
       {
         "strike": 111.0,
         "contract": "UPRO261218C00111000",
-        "bid": 16.8,
+        "bid": 15.6,
         "ask": 19.0,
         "last": 15.99,
-        "iv": 0.6201,
+        "iv": 0.7954,
         "oi": 12.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-30 09:30 ET",
-        "mid": 17.9
+        "mid": 17.3
       },
       {
         "strike": 112.0,
         "contract": "UPRO261218C00112000",
-        "bid": 15.9,
+        "bid": 14.7,
         "ask": 18.1,
         "last": 8.7,
-        "iv": 0.6096,
+        "iv": 0.7773,
         "oi": 22.0,
         "volume": 4.0,
         "last_trade_et": "2026-11-25 12:23 ET",
-        "mid": 17.0
+        "mid": 16.4
       },
       {
         "strike": 114.0,
         "contract": "UPRO261218C00114000",
-        "bid": 14.0,
+        "bid": 13.1,
         "ask": 16.3,
         "last": 11.24,
-        "iv": 0.5767,
+        "iv": 0.502,
         "oi": 7.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-23 09:49 ET",
-        "mid": 15.15
+        "mid": 14.7
       },
       {
         "strike": 115.0,
@@ -209,38 +209,38 @@
       {
         "strike": 116.0,
         "contract": "UPRO261218C00116000",
-        "bid": 12.2,
+        "bid": 11.9,
         "ask": 14.2,
         "last": 9.8,
-        "iv": 0.5254,
+        "iv": 0.5032,
         "oi": 3.0,
         "volume": 2.0,
         "last_trade_et": "2026-11-23 09:43 ET",
-        "mid": 13.2
+        "mid": 13.05
       },
       {
         "strike": 117.0,
         "contract": "UPRO261218C00117000",
-        "bid": 10.2,
+        "bid": 11.0,
         "ask": 13.5,
         "last": 12.5,
-        "iv": 0.6626,
+        "iv": 0.5024,
         "oi": 64.0,
         "volume": 1.0,
         "last_trade_et": "2026-12-01 15:42 ET",
-        "mid": 11.85
+        "mid": 12.25
       },
       {
         "strike": 118.0,
         "contract": "UPRO261218C00118000",
-        "bid": 9.4,
+        "bid": 10.2,
         "ask": 12.0,
         "last": 7.0,
         "iv": 0.5684,
         "oi": 15.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-25 13:54 ET",
-        "mid": 10.7
+        "mid": 11.1
       },
       {
         "strike": 119.0,
@@ -257,26 +257,26 @@
       {
         "strike": 120.0,
         "contract": "UPRO261218C00120000",
-        "bid": 9.6,
+        "bid": 9.2,
         "ask": 10.4,
         "last": 9.9,
-        "iv": 0.5015,
+        "iv": 0.5471,
         "oi": 78.0,
         "volume": 3.0,
         "last_trade_et": "2026-12-03 15:21 ET",
-        "mid": 10.0
+        "mid": 9.8
       },
       {
         "strike": 121.0,
         "contract": "UPRO261218C00121000",
-        "bid": 8.0,
+        "bid": 7.1,
         "ask": 10.3,
         "last": 7.5,
         "iv": 0.6086,
         "oi": 7.0,
         "volume": 1.0,
         "last_trade_et": "2026-11-27 12:39 ET",
-        "mid": 9.15
+        "mid": 8.7
       },
       {
         "strike": 122.0,
@@ -305,14 +305,14 @@
       {
         "strike": 124.0,
         "contract": "UPRO261218C00124000",
-        "bid": 6.4,
+        "bid": 5.0,
         "ask": 7.8,
         "last": 7.68,
         "iv": 0.5418,
         "oi": 17.0,
         "volume": 5.0,
         "last_trade_et": "2026-12-01 11:08 ET",
-        "mid": 7.1
+        "mid": 6.4
       },
       {
         "strike": 125.0,
@@ -329,14 +329,14 @@
       {
         "strike": 126.0,
         "contract": "UPRO261218C00126000",
-        "bid": 5.1,
+        "bid": 4.7,
         "ask": 6.6,
         "last": 5.7,
         "iv": 0.5332,
         "oi": 16.0,
         "volume": 2.0,
         "last_trade_et": "2026-12-03 12:41 ET",
-        "mid": 5.85
+        "mid": 5.65
       },
       {
         "strike": 127.0,
@@ -354,13 +354,13 @@
         "strike": 128.0,
         "contract": "UPRO261218C00128000",
         "bid": 3.6,
-        "ask": 4.6,
+        "ask": 4.7,
         "last": 4.53,
-        "iv": 0.4395,
+        "iv": 0.449,
         "oi": 30.0,
         "volume": 3.0,
         "last_trade_et": "2026-12-03 15:44 ET",
-        "mid": 4.1
+        "mid": 4.15
       },
       {
         "strike": 129.0,
@@ -377,38 +377,38 @@
       {
         "strike": 130.0,
         "contract": "UPRO261218C00130000",
-        "bid": 3.0,
+        "bid": 3.1,
         "ask": 3.7,
         "last": 4.15,
         "iv": 0.438,
         "oi": 499.0,
         "volume": 12.0,
         "last_trade_et": "2026-12-02 10:09 ET",
-        "mid": 3.35
+        "mid": 3.4
       },
       {
         "strike": 131.0,
         "contract": "UPRO261218C00131000",
-        "bid": 2.55,
+        "bid": 2.15,
         "ask": 3.2,
         "last": 3.07,
         "iv": 0.4277,
         "oi": 416.0,
         "volume": 63.0,
         "last_trade_et": "2026-12-03 13:31 ET",
-        "mid": 2.875
+        "mid": 2.675
       },
       {
         "strike": 135.0,
         "contract": "UPRO261218C00135000",
-        "bid": 1.3,
+        "bid": 1.25,
         "ask": 1.6,
-        "last": 1.49,
+        "last": 1.6,
         "iv": 0.3888,
         "oi": 5703.0,
-        "volume": 25.0,
-        "last_trade_et": "2026-12-03 15:38 ET",
-        "mid": 1.45
+        "volume": 30.0,
+        "last_trade_et": "2026-12-03 15:59 ET",
+        "mid": 1.425
       },
       {
         "strike": 140.0,
@@ -498,9 +498,9 @@
         "strike": 175.0,
         "contract": "UPRO261218C00175000",
         "bid": 0.0,
-        "ask": 0.05,
+        "ask": 0.55,
         "last": 0.01,
-        "iv": 0.5742,
+        "iv": 0.791,
         "oi": 127.0,
         "volume": 3.0,
         "last_trade_et": "2026-12-02 10:17 ET",
@@ -640,6 +640,6 @@
       }
     ],
     "spot": 127.81,
-    "as_of_et": "2026-12-03 16:10:23 ET"
+    "as_of_et": "2026-12-03 16:25:21 ET"
   }
 }
