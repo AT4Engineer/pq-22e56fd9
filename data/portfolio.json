@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-04 05:36:50 ET",
-  "generated_at_iso": "2026-12-04T05:36:50-05:00",
+  "generated_at_et": "2026-12-04 05:37:52 ET",
+  "generated_at_iso": "2026-12-04T05:37:52-05:00",
   "trade_date": "2026-12-03",
   "quotes_as_of_et": "2026-12-03 16:00 ET",
   "market_state": "PRE",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "pre-market",
       "session_label": "Pre-market",
-      "total": 14422.57,
+      "total": 14430.8,
       "close_total": 14728.48,
-      "change": -305.91,
-      "change_pct": -2.08,
+      "change": -297.68,
+      "change_pct": -2.02,
       "option_liability": 0.0,
       "cash": 987.3,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 138.74,
-          "ext_price": 135.61,
-          "value": 949.27,
-          "change": -21.91,
-          "change_pct": -2.26
+          "ext_price": 135.52,
+          "value": 948.64,
+          "change": -22.54,
+          "change_pct": -2.32
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 127.7,
-          "ext_price": 124.86,
-          "value": 12486.0,
-          "change": -284.0,
-          "change_pct": -2.22
+          "ext_price": 124.95,
+          "value": 12494.86,
+          "change": -275.14,
+          "change_pct": -2.15
         }
       ],
-      "quote_time_et": "2026-12-04 05:36 ET",
-      "as_of_et": "2026-12-04 05:36:50 ET",
-      "as_of_iso": "2026-12-04T05:36:50-05:00",
+      "quote_time_et": "2026-12-04 05:37 ET",
+      "as_of_et": "2026-12-04 05:37:52 ET",
+      "as_of_iso": "2026-12-04T05:37:52-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-03 16:00 ET",
       "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": 135.61,
+      "ext_price": 135.52,
       "ext_label": "pre-market",
       "share_pct": 6.59
     },
@@ -96,7 +96,7 @@
       "quote_time_et": "2026-12-03 16:00 ET",
       "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": 124.86,
+      "ext_price": 124.95,
       "ext_label": "pre-market",
       "share_pct": 86.7
     }
