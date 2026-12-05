@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-04 20:27:03 ET",
-  "generated_at_iso": "2026-12-04T20:27:03-05:00",
+  "generated_at_et": "2026-12-04 21:51:20 ET",
+  "generated_at_iso": "2026-12-04T21:51:20-05:00",
   "trade_date": "2026-12-04",
   "quotes_as_of_et": "2026-12-04 16:00 ET",
   "market_state": "POSTPOST",
@@ -48,8 +48,8 @@
         }
       ],
       "quote_time_et": "2026-12-04 19:59 ET",
-      "as_of_et": "2026-12-04 20:27:03 ET",
-      "as_of_iso": "2026-12-04T20:27:03-05:00",
+      "as_of_et": "2026-12-04 21:51:20 ET",
+      "as_of_iso": "2026-12-04T21:51:20-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -647,7 +647,7 @@
         "day_high": 137.68,
         "day_low": 130.69,
         "volume": 70233237.0,
-        "avg_volume": 100199169.0,
+        "avg_volume": 100203456.0,
         "high_52w": 225.64,
         "low_52w": 104.83,
         "market_cap": 1792836239360.0,
@@ -990,7 +990,7 @@
         "day_high": 126.11,
         "day_low": 120.68,
         "volume": 2740739.0,
-        "avg_volume": 2526703.0,
+        "avg_volume": 2527327.0,
         "high_52w": 158.63,
         "low_52w": 88.15,
         "market_cap": null,
@@ -1333,7 +1333,7 @@
         "day_high": 141.18,
         "day_low": 136.51,
         "volume": 334956173.0,
-        "avg_volume": 194050977.0,
+        "avg_volume": 194073670.0,
         "high_52w": 243.37,
         "low_52w": 124.5,
         "market_cap": 3351845011456.0,
@@ -1676,7 +1676,7 @@
         "day_high": 259.42,
         "day_low": 252.33,
         "volume": 37485399.0,
-        "avg_volume": 42660072.0,
+        "avg_volume": 42660770.0,
         "high_52w": 287.2,
         "low_52w": 196.0,
         "market_cap": 2752159940608.0,
@@ -1693,7 +1693,7 @@
         ],
         [
           5,
-          257.26
+          257.25
         ],
         [
           10,
@@ -2362,7 +2362,7 @@
         "day_high": 424.57,
         "day_low": 408.36,
         "volume": 30369847.0,
-        "avg_volume": 35961006.0,
+        "avg_volume": 35963309.0,
         "high_52w": 498.83,
         "low_52w": 297.38,
         "market_cap": 1623200104448.0,
@@ -2691,8 +2691,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC",
-      "long_name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "long_name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NasdaqGS",
       "price": 126.0,
       "prev_close": 121.04,
@@ -2702,11 +2702,11 @@
       "market_state": "POSTPOST",
       "stats": {
         "open": 120.53,
-        "day_high": 126.69,
+        "day_high": 126.94,
         "day_low": 111.52,
         "volume": 183559254.0,
-        "avg_volume": 313053070.0,
-        "high_52w": 126.69,
+        "avg_volume": 313177270.0,
+        "high_52w": 126.94,
         "low_52w": 73.85,
         "market_cap": 1684196950016.0,
         "net_assets": null,
