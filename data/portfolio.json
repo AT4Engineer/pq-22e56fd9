@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-04 19:56:02 ET",
-  "generated_at_iso": "2026-12-04T19:56:02-05:00",
+  "generated_at_et": "2026-12-04 20:27:03 ET",
+  "generated_at_iso": "2026-12-04T20:27:03-05:00",
   "trade_date": "2026-12-04",
   "quotes_as_of_et": "2026-12-04 16:00 ET",
-  "market_state": "POST",
-  "market_label": "After hours",
+  "market_state": "POSTPOST",
+  "market_label": "Closed (after hours)",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
     "total": 14100.37,
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 13881.01,
+      "total": 13902.55,
       "close_total": 14100.37,
-      "change": -219.36,
-      "change_pct": -1.56,
+      "change": -197.82,
+      "change_pct": -1.4,
       "option_liability": 0.0,
       "cash": 987.3,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 132.01,
-          "ext_price": 130.26,
-          "value": 911.79,
-          "change": -12.28,
-          "change_pct": -1.33
+          "ext_price": 130.75,
+          "value": 915.25,
+          "change": -8.82,
+          "change_pct": -0.95
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 121.89,
-          "ext_price": 119.82,
-          "value": 11981.92,
-          "change": -207.08,
-          "change_pct": -1.7
+          "ext_price": 120.0,
+          "value": 12000.0,
+          "change": -189.0,
+          "change_pct": -1.55
         }
       ],
-      "quote_time_et": "2026-12-04 19:56 ET",
-      "as_of_et": "2026-12-04 19:56:02 ET",
-      "as_of_iso": "2026-12-04T19:56:02-05:00",
+      "quote_time_et": "2026-12-04 19:59 ET",
+      "as_of_et": "2026-12-04 20:27:03 ET",
+      "as_of_iso": "2026-12-04T20:27:03-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -71,9 +71,9 @@
       "day_change_pct": -4.85,
       "value": 924.07,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "price_source": "regular-session close",
-      "ext_price": 130.26,
+      "ext_price": 130.75,
       "ext_label": "post-market",
       "share_pct": 6.55
     },
@@ -94,9 +94,9 @@
       "day_change_pct": -4.55,
       "value": 12189.0,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "price_source": "regular-session close",
-      "ext_price": 119.82,
+      "ext_price": 120.0,
       "ext_label": "post-market",
       "share_pct": 86.44
     }
@@ -641,7 +641,7 @@
       "change": -6.73,
       "change_pct": -4.85,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 136.03,
         "day_high": 137.68,
@@ -984,7 +984,7 @@
       "change": -5.81,
       "change_pct": -4.55,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 125.09,
         "day_high": 126.11,
@@ -1327,7 +1327,7 @@
       "change": -11.76,
       "change_pct": -7.81,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 140.05,
         "day_high": 141.18,
@@ -1670,7 +1670,7 @@
       "change": -4.26,
       "change_pct": -1.65,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 255.74,
         "day_high": 259.42,
@@ -2013,7 +2013,7 @@
       "change": -0.03,
       "change_pct": -0.03,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 112.48,
         "day_high": 113.52,
@@ -2356,7 +2356,7 @@
       "change": -14.11,
       "change_pct": -3.32,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 420.12,
         "day_high": 424.57,
@@ -2699,7 +2699,7 @@
       "change": 4.96,
       "change_pct": 4.1,
       "quote_time_et": "2026-12-04 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 120.53,
         "day_high": 126.69,
@@ -3364,7 +3364,7 @@
   },
   "caveats": [
     "UPRO Nov 20 2026 $154 call: Option has expired - update data/holdings.json (assigned or expired worthless).",
-    "Market not in regular session (After hours): stocks valued at the regular-session close; extended-hours quotes are not used.",
+    "Market not in regular session (Closed (after hours)): stocks valued at the regular-session close; extended-hours quotes are not used.",
     "Quotes from Yahoo Finance via yfinance (free, unofficial) and may be delayed ~15 minutes."
   ]
 }
