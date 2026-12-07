@@ -9,14 +9,14 @@ premium_received,464.47,premium originally received (blank = not set)
 pl_if_closed,,premium received minus buyback at the ask
 deadline,Buy to close before 4:00 PM ET Fri Nov 20 to keep your shares,
 next_expiry,2026-12-18,next monthly expiry
-next_atm_strike,122.0,strike nearest the share price
-next_bid,4.7,per share
-next_ask,5.9,per share
-next_mid,5.3,per share
-est_premium,470.0,new premium at the bid (conservative)
+next_atm_strike,120.0,strike nearest the share price
+next_bid,5.4,per share
+next_ask,7.1,per share
+next_mid,6.25,per share
+est_premium,540.0,new premium at the bid (conservative)
 net_roll,,new premium (bid) minus buyback (ask); negative = debit
-premium_pct,3.86,premium as % of share value
-annualized_pct,100.5,"premium %, annualized"
-breakeven,117.19,share price minus new premium
+premium_pct,4.51,premium as % of share value
+annualized_pct,149.7,"premium %, annualized"
+breakeven,114.32,share price minus new premium
 premium_income_net,1000.94,all premiums received minus buybacks (recorded)
-as_of_et,2026-12-04 21:52:40 ET,
+as_of_et,2026-12-07 09:45:44 ET,

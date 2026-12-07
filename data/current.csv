@@ -1,6 +1,6 @@
 symbol,price,source,market_value,as_of_et
-SPCX,132.01,regular-session close,924.07,2026-12-04 16:00 ET
-UPRO,121.89,regular-session close,12189.0,2026-12-04 16:00 ET
-UPRO Nov 20 2026 $154 call,0.0,intrinsic value (no quote available),-0.0,2026-12-04 21:52:40 ET
-CASH,1,holdings.json,987.3,2026-12-04 21:52:40 ET
-TOTAL,,account total (stocks + cash + option liability),14100.37,2026-12-04 21:52:40 ET
+SPCX,130.99,live regular session,916.93,2026-12-07 09:45 ET
+UPRO,119.72,live regular session,11972.5,2026-12-07 09:45 ET
+UPRO Nov 20 2026 $154 call,0.0,intrinsic value (no quote available),-0.0,2026-12-07 09:45:44 ET
+CASH,1,holdings.json,987.3,2026-12-07 09:45:44 ET
+TOTAL,,account total (stocks + cash + option liability),13876.73,2026-12-07 09:45:44 ET
