@@ -16,7 +16,7 @@ next_mid,12.8,per share
 est_premium,1150.0,new premium at the bid (conservative)
 net_roll,,new premium (bid) minus buyback (ask); negative = debit
 premium_pct,10.37,premium as % of share value
-annualized_pct,473.1,"premium %, annualized"
-breakeven,99.41,share price minus new premium
+annualized_pct,473.3,"premium %, annualized"
+breakeven,99.35,share price minus new premium
 premium_income_net,1000.94,all premiums received minus buybacks (recorded)
-as_of_et,2026-12-10 14:00:35 ET,
+as_of_et,2026-12-10 14:45:40 ET,
