@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-11 05:51:54 ET",
-  "generated_at_iso": "2026-12-11T05:51:54-05:00",
+  "generated_at_et": "2026-12-11 05:53:20 ET",
+  "generated_at_iso": "2026-12-11T05:53:20-05:00",
   "trade_date": "2026-12-10",
   "quotes_as_of_et": "2026-12-10 16:00 ET",
   "market_state": "PRE",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "pre-market",
       "session_label": "Pre-market",
-      "total": 12925.95,
+      "total": 12924.9,
       "close_total": 12901.84,
-      "change": 24.11,
-      "change_pct": 0.19,
+      "change": 23.06,
+      "change_pct": 0.18,
       "option_liability": 0.0,
       "cash": 987.3,
       "positions": [
@@ -32,10 +32,10 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 139.22,
-          "ext_price": 138.95,
-          "value": 972.65,
-          "change": -1.89,
-          "change_pct": -0.19
+          "ext_price": 138.8,
+          "value": 971.6,
+          "change": -2.94,
+          "change_pct": -0.3
         },
         {
           "symbol": "UPRO",
@@ -47,9 +47,9 @@
           "change_pct": 0.24
         }
       ],
-      "quote_time_et": "2026-12-11 05:51 ET",
-      "as_of_et": "2026-12-11 05:51:54 ET",
-      "as_of_iso": "2026-12-11T05:51:54-05:00",
+      "quote_time_et": "2026-12-11 05:52 ET",
+      "as_of_et": "2026-12-11 05:53:20 ET",
+      "as_of_iso": "2026-12-11T05:53:20-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-10 16:00 ET",
       "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": 138.95,
+      "ext_price": 138.8,
       "ext_label": "pre-market",
       "share_pct": 7.55
     },
