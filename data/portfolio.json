@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-10 19:55:22 ET",
-  "generated_at_iso": "2026-12-10T19:55:22-05:00",
+  "generated_at_et": "2026-12-11 02:03:04 ET",
+  "generated_at_iso": "2026-12-11T02:03:04-05:00",
   "trade_date": "2026-12-10",
   "quotes_as_of_et": "2026-12-10 16:00 ET",
-  "market_state": "POST",
-  "market_label": "After hours",
+  "market_state": "PREPRE",
+  "market_label": "Closed (overnight)",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
     "total": 12901.84,
@@ -17,8 +17,8 @@
     "cash_share_pct": 7.65,
     "option_liability": 0.0,
     "extended": {
-      "available": true,
-      "stale": false,
+      "available": false,
+      "stale": true,
       "session": "post-market",
       "session_label": "After hours",
       "total": 12853.99,
@@ -50,7 +50,7 @@
       "quote_time_et": "2026-12-10 19:55 ET",
       "as_of_et": "2026-12-10 19:55:22 ET",
       "as_of_iso": "2026-12-10T19:55:22-05:00",
-      "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
+      "note": "No extended-hours trading right now. Showing the last extended-hours value."
     }
   },
   "positions": [
@@ -71,10 +71,10 @@
       "day_change_pct": 0.9,
       "value": 974.54,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "price_source": "regular-session close",
-      "ext_price": 136.96,
-      "ext_label": "post-market",
+      "ext_price": null,
+      "ext_label": "",
       "share_pct": 7.55
     },
     {
@@ -94,10 +94,10 @@
       "day_change_pct": -8.83,
       "value": 10940.0,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "price_source": "regular-session close",
-      "ext_price": 109.08,
-      "ext_label": "post-market",
+      "ext_price": null,
+      "ext_label": "",
       "share_pct": 84.79
     }
   ],
@@ -116,7 +116,7 @@
       "strike": 154.0,
       "expiry": "2026-11-20",
       "expiry_close_iso": "2026-11-20T16:00:00-05:00",
-      "dte": -20,
+      "dte": -21,
       "expired": true,
       "spot": 109.4,
       "distance": -44.6,
@@ -535,7 +535,7 @@
     "next": {
       "expiry": "2026-12-18",
       "expiry_label": "Fri Dec 18 2026",
-      "days": 8,
+      "days": 7,
       "spot": 109.4,
       "contracts": 1,
       "multiplier": 100,
@@ -620,7 +620,7 @@
       "est_premium": 1300.0,
       "net_roll": null,
       "premium_pct": 11.88,
-      "annualized_pct": 542.2,
+      "annualized_pct": 619.6,
       "breakeven": 96.4,
       "called_away_value": 10900.0,
       "max_gain_vs_today": 1260.0,
@@ -665,13 +665,13 @@
       "change": 1.24,
       "change_pct": 0.9,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 138.6,
         "day_high": 143.29,
         "day_low": 137.38,
         "volume": 93462128.0,
-        "avg_volume": 99108793.0,
+        "avg_volume": 99114752.0,
         "high_52w": 225.64,
         "low_52w": 104.83,
         "market_cap": 1890755805184.0,
@@ -968,7 +968,7 @@
         ],
         [
           355,
-          138.29
+          138.27
         ],
         [
           360,
@@ -1008,13 +1008,13 @@
       "change": -10.59,
       "change_pct": -8.83,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 116.68,
         "day_high": 120.42,
         "day_low": 109.09,
         "volume": 4561951.0,
-        "avg_volume": 2551688.0,
+        "avg_volume": 2553290.0,
         "high_52w": 158.63,
         "low_52w": 88.15,
         "market_cap": null,
@@ -1351,13 +1351,13 @@
       "change": -7.25,
       "change_pct": -5.46,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 130.77,
         "day_high": 132.89,
         "day_low": 125.08,
         "volume": 263043196.0,
-        "avg_volume": 204745779.0,
+        "avg_volume": 204816547.0,
         "high_52w": 243.37,
         "low_52w": 124.5,
         "market_cap": 3032138645504.0,
@@ -1390,7 +1390,7 @@
         ],
         [
           25,
-          131.51
+          131.48
         ],
         [
           30,
@@ -1678,7 +1678,7 @@
         ],
         [
           385,
-          125.51
+          125.43
         ]
       ],
       "spark_base": 132.82
@@ -1694,13 +1694,13 @@
       "change": -7.66,
       "change_pct": -2.97,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 254.78,
         "day_high": 258.53,
         "day_low": 249.19,
         "volume": 34786659.0,
-        "avg_volume": 42612244.0,
+        "avg_volume": 42613555.0,
         "high_52w": 287.2,
         "low_52w": 196.0,
         "market_cap": 2702095155200.0,
@@ -1733,7 +1733,7 @@
         ],
         [
           25,
-          257.54
+          257.42
         ],
         [
           30,
@@ -2037,7 +2037,7 @@
       "change": -3.79,
       "change_pct": -3.27,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 115.06,
         "day_high": 116.04,
@@ -2380,13 +2380,13 @@
       "change": -1.15,
       "change_pct": -0.33,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 349.35,
         "day_high": 362.45,
         "day_low": 345.75,
         "volume": 31957892.0,
-        "avg_volume": 36527480.0,
+        "avg_volume": 36530998.0,
         "high_52w": 498.83,
         "low_52w": 297.38,
         "market_cap": 1375045943296.0,
@@ -2715,21 +2715,21 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC",
-      "long_name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "long_name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NasdaqGS",
       "price": 116.2,
       "prev_close": 118.47,
       "change": -2.27,
       "change_pct": -1.92,
       "quote_time_et": "2026-12-10 16:00 ET",
-      "market_state": "POST",
+      "market_state": "PREPRE",
       "stats": {
         "open": 120.18,
         "day_high": 124.29,
         "day_low": 115.05,
         "volume": 82727284.0,
-        "avg_volume": 257570178.0,
+        "avg_volume": 257594400.0,
         "high_52w": 128.27,
         "low_52w": 73.85,
         "market_cap": 1553203855360.0,
@@ -3388,7 +3388,7 @@
   },
   "caveats": [
     "UPRO Nov 20 2026 $154 call: Option has expired - update data/holdings.json (assigned or expired worthless).",
-    "Market not in regular session (After hours): stocks valued at the regular-session close; extended-hours quotes are not used.",
+    "Market not in regular session (Closed (overnight)): stocks valued at the regular-session close; extended-hours quotes are not used.",
     "Quotes from Yahoo Finance via yfinance (free, unofficial) and may be delayed ~15 minutes."
   ]
 }
