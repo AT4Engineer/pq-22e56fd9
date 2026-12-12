@@ -1161,7 +1161,7 @@
     "option_mark": 0.0,
     "option_mark_source": "intrinsic value (no quote available)",
     "option_prev_mark": 0.0,
-    "quote_quality": 1,
+    "quote_quality": 3,
     "quote_reused": false,
     "positions": {
       "SPCX": {

@@ -1,7 +1,7 @@
 {
   "as_of": "2026-10-05",
   "note": "Tracking only. No brokerage connection. Updated by the 'Edit portfolio' form on the site (GitHub issue -> apply-trade workflow), or edit by hand.",
-  "cash": 987.3,
+  "cash": 832.63,
   "stocks": [
     {
       "symbol": "SPCX",
@@ -42,10 +42,10 @@
       "position": "short",
       "contracts": 1,
       "multiplier": 100,
-      "strike": 154.0,
-      "expiry": "2026-11-20",
-      "open_price": 4.6447,
-      "note": "Net premium $464.47 from Oct 16 roll (Nov $154 credit net of Oct $154 buyback)"
+      "strike": 125.0,
+      "expiry": "2026-12-18",
+      "open_price": 6.2,
+      "note": "Short 1 UPRO Dec 18 '26 $125 Call (UPRO261218C00125000), premium $6.20/sh per E*Trade 2026-12-12; replaces expired Nov 20 '26 $154 call"
     }
   ],
   "settings": {
