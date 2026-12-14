@@ -32,5 +32,22 @@
       "prev_mark_source": "recorded mark for prior session 2026-11-19",
       "as_of_et": "2026-11-20 13:00:36 ET"
     }
+  },
+  "UPRO|2026-12-18|125|call": {
+    "last_good": {
+      "mark": 0.075,
+      "bid": 0.05,
+      "ask": 0.1,
+      "last": 0.1,
+      "iv": 0.5039,
+      "oi": 662.0,
+      "volume": 116.0,
+      "last_trade_et": "2026-12-14 10:50 ET",
+      "contract": "UPRO261218C00125000",
+      "session": "2026-12-14",
+      "prev_mark": 0.0,
+      "prev_mark_source": "recorded mark for prior session 2026-12-11",
+      "as_of_et": "2026-12-14 11:15:31 ET"
+    }
   }
 }

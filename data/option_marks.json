@@ -1,4 +1,12 @@
 {
   "note": "Option bid/ask mid marks recorded by build_data.py on each regular-session run.",
-  "points": []
+  "points": [
+    {
+      "t": 1797264931,
+      "et": "2026-12-14 11:15 ET",
+      "marks": {
+        "UPRO|2026-12-18|125|call": 0.075
+      }
+    }
+  ]
 }
