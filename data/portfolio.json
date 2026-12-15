@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-15 16:40:45 ET",
-  "generated_at_iso": "2026-12-15T16:40:45-05:00",
+  "generated_at_et": "2026-12-15 16:55:34 ET",
+  "generated_at_iso": "2026-12-15T16:55:34-05:00",
   "trade_date": "2026-12-15",
   "quotes_as_of_et": "2026-12-15 16:00 ET",
   "market_state": "POST",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 12124.92,
+      "total": 12140.43,
       "close_total": 12105.88,
-      "change": 19.04,
-      "change_pct": 0.16,
+      "change": 34.55,
+      "change_pct": 0.29,
       "option_liability": -7.5,
       "cash": 832.63,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 149.25,
-          "ext_price": 148.97,
-          "value": 1042.79,
-          "change": -1.96,
-          "change_pct": -0.19
+          "ext_price": 148.9,
+          "value": 1042.3,
+          "change": -2.45,
+          "change_pct": -0.23
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 102.36,
-          "ext_price": 102.57,
-          "value": 10257.0,
-          "change": 21.0,
-          "change_pct": 0.21
+          "ext_price": 102.73,
+          "value": 10273.0,
+          "change": 37.0,
+          "change_pct": 0.36
         }
       ],
-      "quote_time_et": "2026-12-15 16:40 ET",
-      "as_of_et": "2026-12-15 16:40:45 ET",
-      "as_of_iso": "2026-12-15T16:40:45-05:00",
+      "quote_time_et": "2026-12-15 16:55 ET",
+      "as_of_et": "2026-12-15 16:55:34 ET",
+      "as_of_iso": "2026-12-15T16:55:34-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-15 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 148.97,
+      "ext_price": 148.9,
       "ext_label": "post-market",
       "share_pct": 8.63
     },
@@ -96,7 +96,7 @@
       "quote_time_et": "2026-12-15 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 102.57,
+      "ext_price": 102.73,
       "ext_label": "post-market",
       "share_pct": 84.55
     }
