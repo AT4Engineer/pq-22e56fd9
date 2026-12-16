@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-16 04:28:38 ET",
-  "generated_at_iso": "2026-12-16T04:28:38-05:00",
+  "generated_at_et": "2026-12-16 04:29:18 ET",
+  "generated_at_iso": "2026-12-16T04:29:18-05:00",
   "trade_date": "2026-12-15",
   "quotes_as_of_et": "2026-12-15 16:00 ET",
   "market_state": "PRE",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "pre-market",
       "session_label": "Pre-market",
-      "total": 12335.18,
+      "total": 12335.51,
       "close_total": 12105.88,
-      "change": 229.3,
-      "change_pct": 1.89,
+      "change": 229.63,
+      "change_pct": 1.9,
       "option_liability": -7.5,
       "cash": 832.63,
       "positions": [
@@ -32,10 +32,10 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 149.25,
-          "ext_price": 150.15,
-          "value": 1051.05,
-          "change": 6.3,
-          "change_pct": 0.6
+          "ext_price": 150.2,
+          "value": 1051.38,
+          "change": 6.63,
+          "change_pct": 0.63
         },
         {
           "symbol": "UPRO",
@@ -47,9 +47,9 @@
           "change_pct": 2.18
         }
       ],
-      "quote_time_et": "2026-12-16 04:28 ET",
-      "as_of_et": "2026-12-16 04:28:38 ET",
-      "as_of_iso": "2026-12-16T04:28:38-05:00",
+      "quote_time_et": "2026-12-16 04:29 ET",
+      "as_of_et": "2026-12-16 04:29:18 ET",
+      "as_of_iso": "2026-12-16T04:29:18-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-15 16:00 ET",
       "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": 150.15,
+      "ext_price": 150.2,
       "ext_label": "pre-market",
       "share_pct": 8.63
     },
@@ -2437,7 +2437,7 @@
         ],
         [
           25,
-          375.3
+          375.28
         ],
         [
           30,
@@ -2577,7 +2577,7 @@
         ],
         [
           200,
-          368.43
+          368.42
         ],
         [
           205,
@@ -2733,8 +2733,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
       "price": 129.22,
       "prev_close": 123.21,
@@ -2744,11 +2744,11 @@
       "market_state": "PRE",
       "stats": {
         "open": 125.62,
-        "day_high": 131.84,
+        "day_high": 131.82,
         "day_low": 123.31,
         "volume": 172121633.0,
         "avg_volume": 234241647.0,
-        "high_52w": 131.84,
+        "high_52w": 131.82,
         "low_52w": 73.85,
         "market_cap": 1727237586944.0,
         "net_assets": null,
@@ -2952,7 +2952,7 @@
         ],
         [
           240,
-          129.06
+          129.04
         ],
         [
           245,
