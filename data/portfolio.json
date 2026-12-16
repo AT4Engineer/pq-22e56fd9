@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-16 01:56:16 ET",
-  "generated_at_iso": "2026-12-16T01:56:16-05:00",
+  "generated_at_et": "2026-12-16 04:28:38 ET",
+  "generated_at_iso": "2026-12-16T04:28:38-05:00",
   "trade_date": "2026-12-15",
   "quotes_as_of_et": "2026-12-15 16:00 ET",
-  "market_state": "PREPRE",
-  "market_label": "Closed (overnight)",
+  "market_state": "PRE",
+  "market_label": "Pre-market",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
     "total": 12105.88,
@@ -17,14 +17,14 @@
     "cash_share_pct": 6.88,
     "option_liability": -7.5,
     "extended": {
-      "available": false,
-      "stale": true,
-      "session": "post-market",
-      "session_label": "After hours",
-      "total": 12136.11,
+      "available": true,
+      "stale": false,
+      "session": "pre-market",
+      "session_label": "Pre-market",
+      "total": 12335.18,
       "close_total": 12105.88,
-      "change": 30.23,
-      "change_pct": 0.25,
+      "change": 229.3,
+      "change_pct": 1.89,
       "option_liability": -7.5,
       "cash": 832.63,
       "positions": [
@@ -32,25 +32,25 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 149.25,
-          "ext_price": 148.77,
-          "value": 1041.42,
-          "change": -3.33,
-          "change_pct": -0.32
+          "ext_price": 150.15,
+          "value": 1051.05,
+          "change": 6.3,
+          "change_pct": 0.6
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 102.36,
-          "ext_price": 102.7,
-          "value": 10269.56,
-          "change": 33.56,
-          "change_pct": 0.33
+          "ext_price": 104.59,
+          "value": 10459.0,
+          "change": 223.0,
+          "change_pct": 2.18
         }
       ],
-      "quote_time_et": "2026-12-15 17:10 ET",
-      "as_of_et": "2026-12-15 17:10:48 ET",
-      "as_of_iso": "2026-12-15T17:10:48-05:00",
-      "note": "No extended-hours trading right now. Showing the last extended-hours value."
+      "quote_time_et": "2026-12-16 04:28 ET",
+      "as_of_et": "2026-12-16 04:28:38 ET",
+      "as_of_iso": "2026-12-16T04:28:38-05:00",
+      "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
   "positions": [
@@ -71,10 +71,10 @@
       "day_change_pct": 1.57,
       "value": 1044.75,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": null,
-      "ext_label": "",
+      "ext_price": 150.15,
+      "ext_label": "pre-market",
       "share_pct": 8.63
     },
     {
@@ -94,10 +94,10 @@
       "day_change_pct": -3.82,
       "value": 10236.0,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "price_source": "regular-session close",
-      "ext_price": null,
-      "ext_label": "",
+      "ext_price": 104.59,
+      "ext_label": "pre-market",
       "share_pct": 84.55
     }
   ],
@@ -683,7 +683,7 @@
       "change": 2.3,
       "change_pct": 1.57,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 146.93,
         "day_high": 150.38,
@@ -1026,7 +1026,7 @@
       "change": -4.07,
       "change_pct": -3.82,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 108.13,
         "day_high": 108.42,
@@ -1369,7 +1369,7 @@
       "change": -4.4,
       "change_pct": -3.56,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 123.15,
         "day_high": 123.56,
@@ -1712,7 +1712,7 @@
       "change": -2.41,
       "change_pct": -0.95,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 257.92,
         "day_high": 259.52,
@@ -2055,7 +2055,7 @@
       "change": -0.69,
       "change_pct": -0.63,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 109.58,
         "day_high": 110.09,
@@ -2398,7 +2398,7 @@
       "change": 3.61,
       "change_pct": 1.0,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 375.72,
         "day_high": 379.02,
@@ -2741,7 +2741,7 @@
       "change": 6.01,
       "change_pct": 4.88,
       "quote_time_et": "2026-12-15 16:00 ET",
-      "market_state": "PREPRE",
+      "market_state": "PRE",
       "stats": {
         "open": 125.62,
         "day_high": 131.84,
@@ -3408,7 +3408,7 @@
     "UPRO Dec 18 2026 $125 call: no live bid/ask right now (market closed or no quotes); using the last good bid/ask mid 0.07 from session 2026-12-14 (saved 2026-12-14 11:45:39 ET).",
     "UPRO Dec 18 2026 $125 call: wide bid/ask (0.05 x 0.10); the mid-price mark is approximate.",
     "Next roll preview: No live bid/ask right now; using the last good 2027-01-15 chain from session 2026-12-15 (saved 2026-12-15 16:40:45 ET).",
-    "Market not in regular session (Closed (overnight)): stocks valued at the regular-session close; extended-hours quotes are not used.",
+    "Market not in regular session (Pre-market): stocks valued at the regular-session close; extended-hours quotes are not used.",
     "Quotes from Yahoo Finance via yfinance (free, unofficial) and may be delayed ~15 minutes."
   ]
 }
