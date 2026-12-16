@@ -1225,26 +1225,26 @@
   },
   {
     "date": "2026-12-16",
-    "total": 12241.82,
-    "day_change": -115.42,
-    "day_change_pct": -0.93,
+    "total": 12212.75,
+    "day_change": -144.49,
+    "day_change_pct": -1.17,
     "cash": 832.63,
-    "option_liability": -7.5,
-    "option_mark": 0.075,
-    "option_mark_source": "last good bid/ask mid (session 2026-12-14, saved 2026-12-14 11:45:39 ET); no live bid/ask now",
+    "option_liability": -3.0,
+    "option_mark": 0.03,
+    "option_mark_source": "last trade (no two-sided quote)",
     "option_prev_mark": 0.075,
     "quote_quality": 2,
-    "quote_reused": true,
+    "quote_reused": false,
     "positions": {
       "SPCX": {
-        "value": 1047.69,
-        "day_pct": 0.28
+        "value": 1019.12,
+        "day_pct": -2.45
       },
       "UPRO": {
-        "value": 10369.0,
+        "value": 10364.0,
         "day_pct": 1.25
       }
     },
-    "updated_et": "2026-12-16 09:45:31 ET"
+    "updated_et": "2026-12-16 11:45:57 ET"
   }
 ]
