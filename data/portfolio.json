@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-17 17:42:45 ET",
-  "generated_at_iso": "2026-12-17T17:42:45-05:00",
+  "generated_at_et": "2026-12-17 18:25:47 ET",
+  "generated_at_iso": "2026-12-17T18:25:47-05:00",
   "trade_date": "2026-12-17",
   "quotes_as_of_et": "2026-12-17 16:00 ET",
   "market_state": "POST",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 13417.19,
+      "total": 13363.89,
       "close_total": 13507.5,
-      "change": -90.31,
-      "change_pct": -0.67,
+      "change": -143.61,
+      "change_pct": -1.06,
       "option_liability": -3.0,
       "cash": 832.63,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 152.41,
-          "ext_price": 151.08,
-          "value": 1057.56,
-          "change": -9.31,
-          "change_pct": -0.87
+          "ext_price": 151.18,
+          "value": 1058.26,
+          "change": -8.61,
+          "change_pct": -0.81
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 116.11,
-          "ext_price": 115.3,
-          "value": 11530.0,
-          "change": -81.0,
-          "change_pct": -0.7
+          "ext_price": 114.76,
+          "value": 11476.0,
+          "change": -135.0,
+          "change_pct": -1.16
         }
       ],
-      "quote_time_et": "2026-12-17 17:42 ET",
-      "as_of_et": "2026-12-17 17:42:45 ET",
-      "as_of_iso": "2026-12-17T17:42:45-05:00",
+      "quote_time_et": "2026-12-17 18:20 ET",
+      "as_of_et": "2026-12-17 18:25:47 ET",
+      "as_of_iso": "2026-12-17T18:25:47-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-17 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 151.08,
+      "ext_price": 151.18,
       "ext_label": "post-market",
       "share_pct": 7.9
     },
@@ -96,7 +96,7 @@
       "quote_time_et": "2026-12-17 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 115.3,
+      "ext_price": 114.76,
       "ext_label": "post-market",
       "share_pct": 85.96
     }
@@ -141,7 +141,7 @@
       "last_trade_et": "2026-12-17 14:02 ET",
       "assignment_risk": "LOW",
       "assignment_note": "Well below the strike.",
-      "prob_finish_itm": 0.0024,
+      "prob_finish_itm": 0.0021,
       "assigned_proceeds": 12500.0,
       "shares_at_risk": 100,
       "quote_quality": 2,
@@ -1022,7 +1022,7 @@
         ],
         [
           385,
-          152.4
+          152.39
         ]
       ],
       "spark_base": 147.21
@@ -1293,7 +1293,7 @@
         ],
         [
           295,
-          114.88
+          114.87
         ],
         [
           300,
@@ -1708,7 +1708,7 @@
         ],
         [
           385,
-          137.97
+          137.95
         ]
       ],
       "spark_base": 123.28
@@ -1971,7 +1971,7 @@
         ],
         [
           285,
-          259.49
+          259.5
         ],
         [
           290,
@@ -2413,7 +2413,7 @@
       "market_state": "POST",
       "stats": {
         "open": 373.06,
-        "day_high": 381.1,
+        "day_high": 381.11,
         "day_low": 371.08,
         "volume": 25799701.0,
         "avg_volume": 36571917.0,
@@ -2429,7 +2429,7 @@
       "spark": [
         [
           0,
-          373.9
+          373.93
         ],
         [
           5,
@@ -2745,8 +2745,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
       "price": 137.5,
       "prev_close": 131.4,
@@ -3080,7 +3080,7 @@
         ],
         [
           385,
-          137.11
+          137.26
         ]
       ],
       "spark_base": 131.4
