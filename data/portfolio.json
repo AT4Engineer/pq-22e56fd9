@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-16 20:45:12 ET",
-  "generated_at_iso": "2026-12-16T20:45:12-05:00",
+  "generated_at_et": "2026-12-16 20:45:52 ET",
+  "generated_at_iso": "2026-12-16T20:45:52-05:00",
   "trade_date": "2026-12-16",
   "quotes_as_of_et": "2026-12-16 16:00 ET",
   "market_state": "POSTPOST",
@@ -48,8 +48,8 @@
         }
       ],
       "quote_time_et": "2026-12-16 19:59 ET",
-      "as_of_et": "2026-12-16 20:45:12 ET",
-      "as_of_iso": "2026-12-16T20:45:12-05:00",
+      "as_of_et": "2026-12-16 20:45:52 ET",
+      "as_of_iso": "2026-12-16T20:45:52-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -932,7 +932,7 @@
         ],
         [
           280,
-          148.82
+          148.83
         ],
         [
           285,
@@ -1721,7 +1721,7 @@
       "market_state": "POSTPOST",
       "stats": {
         "open": 249.72,
-        "day_high": 250.88,
+        "day_high": 251.01,
         "day_low": 245.56,
         "volume": 49478511.0,
         "avg_volume": 42877888.0,
@@ -1885,7 +1885,7 @@
         ],
         [
           185,
-          248.67
+          248.68
         ],
         [
           190,
@@ -2408,7 +2408,7 @@
       "stats": {
         "open": 371.61,
         "day_high": 371.61,
-        "day_low": 358.93,
+        "day_low": 358.95,
         "volume": 27153540.0,
         "avg_volume": 36757471.0,
         "high_52w": 498.83,
@@ -2739,8 +2739,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
       "price": 131.4,
       "prev_close": 129.22,
