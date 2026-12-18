@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-18 16:25:44 ET",
-  "generated_at_iso": "2026-12-18T16:25:44-05:00",
+  "generated_at_et": "2026-12-18 16:55:35 ET",
+  "generated_at_iso": "2026-12-18T16:55:35-05:00",
   "trade_date": "2026-12-18",
   "quotes_as_of_et": "2026-12-18 16:00 ET",
   "market_state": "POST",
   "market_label": "After hours",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
-    "total": 14018.63,
+    "total": 14017.63,
     "prev_total": 13507.5,
-    "day_change": 511.13,
+    "day_change": 510.13,
     "day_change_pct": 3.78,
-    "stocks_value": 13196.0,
+    "stocks_value": 13195.0,
     "cash": 832.63,
     "cash_share_pct": 5.94,
     "option_liability": -10.0,
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 14010.43,
-      "close_total": 14018.63,
-      "change": -8.2,
-      "change_pct": -0.06,
+      "total": 14013.48,
+      "close_total": 14017.63,
+      "change": -4.15,
+      "change_pct": -0.03,
       "option_liability": -10.0,
       "cash": 832.63,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 154.0,
-          "ext_price": 154.4,
-          "value": 1080.8,
-          "change": 2.8,
-          "change_pct": 0.26
+          "ext_price": 154.55,
+          "value": 1081.85,
+          "change": 3.85,
+          "change_pct": 0.36
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
-          "close": 121.18,
-          "ext_price": 121.07,
-          "value": 12107.0,
-          "change": -11.0,
-          "change_pct": -0.09
+          "close": 121.17,
+          "ext_price": 121.09,
+          "value": 12109.0,
+          "change": -8.0,
+          "change_pct": -0.07
         }
       ],
-      "quote_time_et": "2026-12-18 16:25 ET",
-      "as_of_et": "2026-12-18 16:25:44 ET",
-      "as_of_iso": "2026-12-18T16:25:44-05:00",
+      "quote_time_et": "2026-12-18 16:55 ET",
+      "as_of_et": "2026-12-18 16:55:35 ET",
+      "as_of_iso": "2026-12-18T16:55:35-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,30 +73,30 @@
       "quote_time_et": "2026-12-18 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 154.4,
+      "ext_price": 154.55,
       "ext_label": "post-market",
       "share_pct": 7.69
     },
     {
       "avg_cost": 154.155,
       "cost_basis": 15415.5,
-      "unrealized": -3297.5,
-      "unrealized_pct": -21.39,
+      "unrealized": -3298.5,
+      "unrealized_pct": -21.4,
       "symbol": "UPRO",
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
       "shares": 100,
-      "price": 121.18,
+      "price": 121.17,
       "prev_close": 116.11,
-      "day_change_per_share": 5.07,
-      "day_change": 507.0,
-      "day_change_pct": 4.37,
-      "value": 12118.0,
+      "day_change_per_share": 5.06,
+      "day_change": 506.0,
+      "day_change_pct": 4.36,
+      "value": 12117.0,
       "quote_time_et": "2026-12-18 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 121.07,
+      "ext_price": 121.09,
       "ext_label": "post-market",
       "share_pct": 86.44
     }
@@ -118,8 +118,8 @@
       "expiry_close_iso": "2026-12-18T16:00:00-05:00",
       "dte": 0,
       "expired": false,
-      "spot": 121.18,
-      "distance": -3.82,
+      "spot": 121.17,
+      "distance": -3.83,
       "distance_pct": -3.06,
       "status": "OTM",
       "itm": false,
@@ -484,8 +484,8 @@
     },
     {
       "date": "2026-12-18",
-      "total": 14018.63,
-      "day_change": 511.13,
+      "total": 14017.63,
+      "day_change": 510.13,
       "day_change_pct": 3.78
     }
   ],
@@ -548,7 +548,7 @@
       "expiry": "2026-12-18",
       "contracts": 1,
       "multiplier": 100,
-      "spot": 121.18,
+      "spot": 121.17,
       "itm": false,
       "mark": 0.1,
       "bid": 0.0,
@@ -572,7 +572,7 @@
       "expiry": "2027-01-15",
       "expiry_label": "Fri Jan 15 2027",
       "days": 28,
-      "spot": 121.18,
+      "spot": 121.17,
       "contracts": 1,
       "multiplier": 100,
       "quote_note": null,
@@ -583,7 +583,7 @@
           "bid": 6.0,
           "ask": 7.6,
           "last": 4.9,
-          "iv": 0.478,
+          "iv": 0.4785,
           "oi": 3.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-18 10:03 ET",
@@ -596,7 +596,7 @@
           "bid": 5.8,
           "ask": 6.3,
           "last": 5.9,
-          "iv": 0.4199,
+          "iv": 0.4203,
           "oi": 856.0,
           "volume": 71.0,
           "last_trade_et": "2026-12-18 15:58 ET",
@@ -609,7 +609,7 @@
           "bid": 4.9,
           "ask": 6.2,
           "last": 5.59,
-          "iv": 0.449,
+          "iv": 0.4493,
           "oi": 5.0,
           "volume": 5.0,
           "last_trade_et": "2026-12-18 15:33 ET",
@@ -622,7 +622,7 @@
           "bid": 4.4,
           "ask": 5.7,
           "last": 5.0,
-          "iv": 0.4465,
+          "iv": 0.4469,
           "oi": 3.0,
           "volume": 7.0,
           "last_trade_et": "2026-12-18 13:20 ET",
@@ -635,7 +635,7 @@
           "bid": 3.9,
           "ask": 5.2,
           "last": 3.3,
-          "iv": 0.4421,
+          "iv": 0.4425,
           "oi": 42.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-18 10:12 ET",
@@ -649,7 +649,7 @@
       "ask": 6.2,
       "mid": 5.55,
       "last": 5.59,
-      "iv": 0.449,
+      "iv": 0.4493,
       "oi": 5.0,
       "volume": 5.0,
       "last_trade_et": "2026-12-18 15:33 ET",
@@ -657,9 +657,9 @@
       "net_roll": 480.0,
       "premium_pct": 4.04,
       "annualized_pct": 52.7,
-      "breakeven": 116.28,
+      "breakeven": 116.27,
       "called_away_value": 12100.0,
-      "max_gain_vs_today": 472.0,
+      "max_gain_vs_today": 473.0,
       "above_text": "Above $121 on Fri Jan 15 2027: the call is in the money. Buy it back before 4:00 PM ET to keep the shares and roll again (it costs more the higher UPRO is), or let the 100 shares be sold at $121 ($12,100.00). You keep $490.00 either way.",
       "below_text": "Below $121: the call expires worthless. You keep $490.00 and the 100 shares, which are worth less if UPRO fell.",
       "underlying": "UPRO",
@@ -720,7 +720,7 @@
       "spark": [
         [
           0,
-          152.58
+          152.56
         ],
         [
           5,
@@ -1039,10 +1039,10 @@
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
-      "price": 121.18,
+      "price": 121.17,
       "prev_close": 116.11,
-      "change": 5.07,
-      "change_pct": 4.37,
+      "change": 5.06,
+      "change_pct": 4.36,
       "quote_time_et": "2026-12-18 16:00 ET",
       "market_state": "POST",
       "stats": {
@@ -1406,7 +1406,7 @@
       "spark": [
         [
           0,
-          135.99
+          135.95
         ],
         [
           5,
@@ -1418,7 +1418,7 @@
         ],
         [
           15,
-          135.56
+          135.57
         ],
         [
           20,
@@ -1921,7 +1921,7 @@
         ],
         [
           215,
-          265.79
+          265.8
         ],
         [
           220,
@@ -2057,7 +2057,7 @@
         ],
         [
           385,
-          264.71
+          264.67
         ]
       ],
       "spark_base": 259.43
@@ -2439,7 +2439,7 @@
         ],
         [
           5,
-          381.52
+          381.43
         ],
         [
           10,
@@ -2743,7 +2743,7 @@
         ],
         [
           385,
-          393.33
+          393.42
         ]
       ],
       "spark_base": 376.03
@@ -2751,8 +2751,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
       "price": 155.07,
       "prev_close": 137.5,
