@@ -1,6 +1,6 @@
 symbol,price,source,market_value,as_of_et
-SPCX,149.89,live regular session,1049.23,2026-12-18 10:15 ET
-UPRO,117.34,live regular session,11734.5,2026-12-18 10:15 ET
-UPRO261218C00125000,0.05,last trade (no two-sided quote),-5.0,2026-12-18 10:15:33 ET
-CASH,1,holdings.json,832.63,2026-12-18 10:15:33 ET
-TOTAL,,account total (stocks + cash + option liability),13611.36,2026-12-18 10:15:33 ET
+SPCX,149.95,live regular session,1049.65,2026-12-18 10:46 ET
+UPRO,119.06,live regular session,11905.5,2026-12-18 10:46 ET
+UPRO261218C00125000,0.05,last trade (no two-sided quote),-5.0,2026-12-18 10:46:03 ET
+CASH,1,holdings.json,832.63,2026-12-18 10:46:03 ET
+TOTAL,,account total (stocks + cash + option liability),13782.78,2026-12-18 10:46:03 ET
