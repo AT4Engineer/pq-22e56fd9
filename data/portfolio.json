@@ -1,24 +1,24 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-18 23:58:56 ET",
-  "generated_at_iso": "2026-12-18T23:58:56-05:00",
-  "trade_date": "2026-12-18",
-  "quotes_as_of_et": "2026-12-18 16:00 ET",
-  "market_state": "POSTPOST",
-  "market_label": "Closed (after hours)",
+  "generated_at_et": "2026-12-21 09:45:46 ET",
+  "generated_at_iso": "2026-12-21T09:45:46-05:00",
+  "trade_date": "2026-12-21",
+  "quotes_as_of_et": "2026-12-21 09:45 ET",
+  "market_state": "REGULAR",
+  "market_label": "Market open",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
-    "total": 14020.13,
-    "prev_total": 13507.5,
-    "day_change": 512.63,
-    "day_change_pct": 3.8,
-    "stocks_value": 13195.0,
+    "total": 14199.32,
+    "prev_total": 14017.63,
+    "day_change": 181.69,
+    "day_change_pct": 1.3,
+    "stocks_value": 13366.69,
     "cash": 832.63,
-    "cash_share_pct": 5.94,
-    "option_liability": -7.5,
+    "cash_share_pct": 5.86,
+    "option_liability": 0.0,
     "extended": {
-      "available": true,
-      "stale": false,
+      "available": false,
+      "stale": true,
       "session": "post-market",
       "session_label": "After hours",
       "total": 14072.28,
@@ -50,7 +50,7 @@
       "quote_time_et": "2026-12-18 19:59 ET",
       "as_of_et": "2026-12-18 23:58:56 ET",
       "as_of_iso": "2026-12-18T23:58:56-05:00",
-      "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
+      "note": "No extended-hours trading right now. Showing the last extended-hours value."
     }
   },
   "positions": [
@@ -64,47 +64,47 @@
       "long_name": "Space Exploration Technologies Corp.",
       "exchange": "Nasdaq",
       "shares": 7,
-      "price": 154.0,
-      "prev_close": 152.41,
-      "day_change_per_share": 1.59,
-      "day_change": 11.13,
-      "day_change_pct": 1.04,
-      "value": 1078.0,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
-      "price_source": "regular-session close",
-      "ext_price": 154.59,
-      "ext_label": "post-market",
-      "share_pct": 7.69
+      "price": 154.1,
+      "prev_close": 154.0,
+      "day_change_per_share": 0.1,
+      "day_change": 0.7,
+      "day_change_pct": 0.06,
+      "value": 1078.7,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
+      "price_source": "live regular session",
+      "ext_price": null,
+      "ext_label": "",
+      "share_pct": 7.6
     },
     {
       "avg_cost": 154.155,
       "cost_basis": 15415.5,
-      "unrealized": -3298.5,
-      "unrealized_pct": -21.4,
+      "unrealized": -3127.51,
+      "unrealized_pct": -20.29,
       "symbol": "UPRO",
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
       "shares": 100,
-      "price": 121.17,
-      "prev_close": 116.11,
-      "day_change_per_share": 5.06,
-      "day_change": 506.0,
-      "day_change_pct": 4.36,
-      "value": 12117.0,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
-      "price_source": "regular-session close",
-      "ext_price": 121.65,
-      "ext_label": "post-market",
-      "share_pct": 86.43
+      "price": 122.88,
+      "prev_close": 121.18,
+      "day_change_per_share": 1.7,
+      "day_change": 169.99,
+      "day_change_pct": 1.4,
+      "value": 12287.99,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
+      "price_source": "live regular session",
+      "ext_price": null,
+      "ext_label": "",
+      "share_pct": 86.54
     }
   ],
   "options": [
     {
       "open_price": 6.2,
-      "unrealized": 612.5,
+      "unrealized": 620.0,
       "key": "UPRO|2026-12-18|125|call",
       "label": "UPRO Dec 18 2026 $125 call",
       "contract": null,
@@ -116,41 +116,41 @@
       "strike": 125.0,
       "expiry": "2026-12-18",
       "expiry_close_iso": "2026-12-18T16:00:00-05:00",
-      "dte": 0,
-      "expired": false,
-      "spot": 121.17,
-      "distance": -3.83,
-      "distance_pct": -3.06,
+      "dte": -3,
+      "expired": true,
+      "spot": 122.88,
+      "distance": -2.12,
+      "distance_pct": -1.7,
       "status": "OTM",
       "itm": false,
       "covered": true,
-      "bid": 0.05,
-      "ask": 0.1,
-      "last": 0.1,
-      "mark": 0.075,
-      "mark_source": "last good bid/ask mid (session 2026-12-14, saved 2026-12-14 11:45:39 ET); no live bid/ask now",
+      "bid": null,
+      "ask": null,
+      "last": null,
+      "mark": 0.0,
+      "mark_source": "intrinsic value (no quote available)",
       "intrinsic": 0.0,
-      "extrinsic": 0.075,
-      "liability": -7.5,
-      "day_change": -4.5,
-      "prev_mark": 0.03,
-      "prev_mark_source": "recorded mark for prior session 2026-12-17",
-      "iv": 0.5566,
-      "open_interest": 662.0,
-      "volume": 116.0,
+      "extrinsic": 0.0,
+      "liability": -0.0,
+      "day_change": 10.0,
+      "prev_mark": 0.1,
+      "prev_mark_source": "recorded mark for prior session 2026-12-18",
+      "iv": null,
+      "open_interest": null,
+      "volume": null,
       "last_trade_et": null,
-      "assignment_risk": "MODERATE",
-      "assignment_note": "Some cushion below the strike, but UPRO moves 3x the S&P 500.",
+      "assignment_risk": "ELEVATED",
+      "assignment_note": "Close to the strike - a normal UPRO day could push it above.",
       "prob_finish_itm": null,
       "assigned_proceeds": 12500.0,
       "shares_at_risk": 100,
-      "quote_quality": 2,
-      "quote_reused": true,
-      "quote_as_of_et": "2026-12-14 11:45:39 ET"
+      "quote_quality": 1,
+      "quote_reused": false,
+      "quote_as_of_et": null
     }
   ],
   "stats": {
-    "days_tracked": 54,
+    "days_tracked": 55,
     "all_time_high": 16874.38,
     "best_day": {
       "date": "2026-12-17",
@@ -487,6 +487,12 @@
       "total": 14017.63,
       "day_change": 510.13,
       "day_change_pct": 3.78
+    },
+    {
+      "date": "2026-12-21",
+      "total": 14199.32,
+      "day_change": 181.69,
+      "day_change_pct": 1.3
     }
   ],
   "watchlist": [
@@ -548,22 +554,22 @@
       "expiry": "2026-12-18",
       "contracts": 1,
       "multiplier": 100,
-      "spot": 121.17,
+      "spot": 122.88,
       "itm": false,
-      "mark": 0.075,
-      "bid": 0.05,
-      "ask": 0.1,
-      "mid": 0.075,
-      "mark_source": "last good bid/ask mid (session 2026-12-14, saved 2026-12-14 11:45:39 ET); no live bid/ask now",
-      "quote_reused": true,
-      "quote_as_of_et": "2026-12-14 11:45:39 ET",
-      "buyback_ask": 10.0,
-      "buyback_mid": 7.5,
-      "buyback_mark": 7.5,
+      "mark": 0.0,
+      "bid": null,
+      "ask": null,
+      "mid": null,
+      "mark_source": "intrinsic value (no quote available)",
+      "quote_reused": false,
+      "quote_as_of_et": null,
+      "buyback_ask": null,
+      "buyback_mid": null,
+      "buyback_mark": 0.0,
       "premium_received_per_share": 6.2,
       "premium_received": 620.0,
-      "pl_if_closed_ask": 610.0,
-      "pl_if_closed_mid": 612.5,
+      "pl_if_closed_ask": null,
+      "pl_if_closed_mid": null,
       "deadline_iso": "2026-12-18T16:00:00-05:00",
       "deadline_text": "Buy to close before 4:00 PM ET Fri Dec 18 to keep your shares",
       "expired": true
@@ -571,38 +577,12 @@
     "next": {
       "expiry": "2027-01-15",
       "expiry_label": "Fri Jan 15 2027",
-      "days": 28,
-      "spot": 121.17,
+      "days": 25,
+      "spot": 122.88,
       "contracts": 1,
       "multiplier": 100,
-      "quote_note": null,
+      "quote_note": "No live bid/ask right now; using the last good 2027-01-15 chain from session 2026-12-18 (saved 2026-12-18 19:55:45 ET).",
       "strikes": [
-        {
-          "strike": 119.0,
-          "contract": "UPRO270115C00119000",
-          "bid": 6.0,
-          "ask": 7.6,
-          "last": 4.9,
-          "iv": 0.4869,
-          "oi": 3.0,
-          "volume": 2.0,
-          "last_trade_et": "2026-12-18 10:03 ET",
-          "mid": 6.8,
-          "atm": false
-        },
-        {
-          "strike": 120.0,
-          "contract": "UPRO270115C00120000",
-          "bid": 5.8,
-          "ask": 6.3,
-          "last": 5.9,
-          "iv": 0.4277,
-          "oi": 856.0,
-          "volume": 71.0,
-          "last_trade_et": "2026-12-18 15:58 ET",
-          "mid": 6.05,
-          "atm": false
-        },
         {
           "strike": 121.0,
           "contract": "UPRO270115C00121000",
@@ -614,7 +594,7 @@
           "volume": 5.0,
           "last_trade_et": "2026-12-18 15:33 ET",
           "mid": 5.55,
-          "atm": true
+          "atm": false
         },
         {
           "strike": 122.0,
@@ -640,30 +620,56 @@
           "volume": 2.0,
           "last_trade_et": "2026-12-18 10:12 ET",
           "mid": 4.55,
+          "atm": true
+        },
+        {
+          "strike": 124.0,
+          "contract": "UPRO270115C00124000",
+          "bid": 3.2,
+          "ask": 4.7,
+          "last": 2.12,
+          "iv": 0.4439,
+          "oi": 245.0,
+          "volume": 1.0,
+          "last_trade_et": "2026-12-14 11:13 ET",
+          "mid": 3.95,
+          "atm": false
+        },
+        {
+          "strike": 125.0,
+          "contract": "UPRO270115C00125000",
+          "bid": 2.8,
+          "ask": 4.0,
+          "last": 3.6,
+          "iv": 0.4202,
+          "oi": 614.0,
+          "volume": 17.0,
+          "last_trade_et": "2026-12-18 14:53 ET",
+          "mid": 3.4,
           "atm": false
         }
       ],
-      "atm_strike": 121.0,
-      "contract": "UPRO270115C00121000",
-      "bid": 4.9,
-      "ask": 6.2,
-      "mid": 5.55,
-      "last": 5.59,
-      "iv": 0.4573,
-      "oi": 5.0,
-      "volume": 5.0,
-      "last_trade_et": "2026-12-18 15:33 ET",
-      "est_premium": 490.0,
-      "net_roll": 480.0,
-      "premium_pct": 4.04,
-      "annualized_pct": 52.7,
-      "breakeven": 116.27,
-      "called_away_value": 12100.0,
-      "max_gain_vs_today": 473.0,
-      "above_text": "Above $121 on Fri Jan 15 2027: the call is in the money. Buy it back before 4:00 PM ET to keep the shares and roll again (it costs more the higher UPRO is), or let the 100 shares be sold at $121 ($12,100.00). You keep $490.00 either way.",
-      "below_text": "Below $121: the call expires worthless. You keep $490.00 and the 100 shares, which are worth less if UPRO fell.",
+      "atm_strike": 123.0,
+      "contract": "UPRO270115C00123000",
+      "bid": 3.9,
+      "ask": 5.2,
+      "mid": 4.55,
+      "last": 3.3,
+      "iv": 0.4503,
+      "oi": 42.0,
+      "volume": 2.0,
+      "last_trade_et": "2026-12-18 10:12 ET",
+      "est_premium": 390.0,
+      "net_roll": null,
+      "premium_pct": 3.17,
+      "annualized_pct": 46.3,
+      "breakeven": 118.98,
+      "called_away_value": 12300.0,
+      "max_gain_vs_today": 402.01,
+      "above_text": "Above $123 on Fri Jan 15 2027: the call is in the money. Buy it back before 4:00 PM ET to keep the shares and roll again (it costs more the higher UPRO is), or let the 100 shares be sold at $123 ($12,300.00). You keep $390.00 either way.",
+      "below_text": "Below $123: the call expires worthless. You keep $390.00 and the 100 shares, which are worth less if UPRO fell.",
       "underlying": "UPRO",
-      "quote_time_et": "2026-12-18 16:00 ET"
+      "quote_time_et": "2026-12-21 09:45 ET"
     },
     "dividends": [
       {
@@ -696,21 +702,21 @@
       "name": "SpaceX",
       "long_name": "Space Exploration Technologies Corp.",
       "exchange": "Nasdaq",
-      "price": 154.0,
-      "prev_close": 152.41,
-      "change": 1.59,
-      "change_pct": 1.04,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 154.1,
+      "prev_close": 154.0,
+      "change": 0.1,
+      "change_pct": 0.06,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 151.46,
-        "day_high": 155.2,
-        "day_low": 148.48,
-        "volume": 383203092.0,
-        "avg_volume": 99412898.0,
+        "open": 154.9,
+        "day_high": 156.76,
+        "day_low": 153.77,
+        "volume": 16115499.0,
+        "avg_volume": 104195101.0,
         "high_52w": 225.64,
         "low_52w": 104.83,
-        "market_cap": 2091483922432.0,
+        "market_cap": 2092842090496.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -720,318 +726,22 @@
       "spark": [
         [
           0,
-          152.58
+          155.79
         ],
         [
           5,
-          153.0
+          154.49
         ],
         [
           10,
-          152.33
+          153.94
         ],
         [
           15,
-          152.51
-        ],
-        [
-          20,
-          151.42
-        ],
-        [
-          25,
-          150.29
-        ],
-        [
-          30,
-          149.8
-        ],
-        [
-          35,
-          149.34
-        ],
-        [
-          40,
-          149.73
-        ],
-        [
-          45,
-          149.9
-        ],
-        [
-          50,
-          150.14
-        ],
-        [
-          55,
-          149.73
-        ],
-        [
-          60,
-          149.65
-        ],
-        [
-          65,
-          150.0
-        ],
-        [
-          70,
-          149.91
-        ],
-        [
-          75,
-          150.26
-        ],
-        [
-          80,
-          150.4
-        ],
-        [
-          85,
-          150.27
-        ],
-        [
-          90,
-          150.17
-        ],
-        [
-          95,
-          150.61
-        ],
-        [
-          100,
-          150.65
-        ],
-        [
-          105,
-          150.82
-        ],
-        [
-          110,
-          151.1
-        ],
-        [
-          115,
-          151.14
-        ],
-        [
-          120,
-          151.11
-        ],
-        [
-          125,
-          151.3
-        ],
-        [
-          130,
-          151.53
-        ],
-        [
-          135,
-          151.41
-        ],
-        [
-          140,
-          151.15
-        ],
-        [
-          145,
-          150.71
-        ],
-        [
-          150,
-          150.96
-        ],
-        [
-          155,
-          149.97
-        ],
-        [
-          160,
-          150.4
-        ],
-        [
-          165,
-          150.22
-        ],
-        [
-          170,
-          150.27
-        ],
-        [
-          175,
-          150.21
-        ],
-        [
-          180,
-          150.71
-        ],
-        [
-          185,
-          151.19
-        ],
-        [
-          190,
-          151.42
-        ],
-        [
-          195,
-          151.01
-        ],
-        [
-          200,
-          150.57
-        ],
-        [
-          205,
-          150.68
-        ],
-        [
-          210,
-          150.97
-        ],
-        [
-          215,
-          151.15
-        ],
-        [
-          220,
-          151.21
-        ],
-        [
-          225,
-          151.09
-        ],
-        [
-          230,
-          150.95
-        ],
-        [
-          235,
-          151.02
-        ],
-        [
-          240,
-          150.96
-        ],
-        [
-          245,
-          151.13
-        ],
-        [
-          250,
-          151.26
-        ],
-        [
-          255,
-          151.21
-        ],
-        [
-          260,
-          151.3
-        ],
-        [
-          265,
-          151.38
-        ],
-        [
-          270,
-          151.44
-        ],
-        [
-          275,
-          151.54
-        ],
-        [
-          280,
-          151.42
-        ],
-        [
-          285,
-          151.59
-        ],
-        [
-          290,
-          151.6
-        ],
-        [
-          295,
-          151.1
-        ],
-        [
-          300,
-          151.32
-        ],
-        [
-          305,
-          151.21
-        ],
-        [
-          310,
-          151.25
-        ],
-        [
-          315,
-          150.98
-        ],
-        [
-          320,
-          151.19
-        ],
-        [
-          325,
-          151.06
-        ],
-        [
-          330,
-          151.35
-        ],
-        [
-          335,
-          151.55
-        ],
-        [
-          340,
-          151.76
-        ],
-        [
-          345,
-          152.33
-        ],
-        [
-          350,
-          152.07
-        ],
-        [
-          355,
-          152.18
-        ],
-        [
-          360,
-          152.22
-        ],
-        [
-          365,
-          152.28
-        ],
-        [
-          370,
-          152.21
-        ],
-        [
-          375,
-          152.79
-        ],
-        [
-          380,
-          154.63
-        ],
-        [
-          385,
-          153.98
+          154.11
         ]
       ],
-      "spark_base": 152.41
+      "spark_base": 154.0
     },
     "UPRO": {
       "symbol": "UPRO",
@@ -1039,18 +749,18 @@
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
-      "price": 121.17,
-      "prev_close": 116.11,
-      "change": 5.06,
-      "change_pct": 4.36,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 122.88,
+      "prev_close": 121.18,
+      "change": 1.7,
+      "change_pct": 1.4,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 116.12,
-        "day_high": 121.74,
-        "day_low": 115.08,
-        "volume": 2533233.0,
-        "avg_volume": 2667773.0,
+        "open": 123.1,
+        "day_high": 124.2,
+        "day_low": 122.43,
+        "volume": 714581.0,
+        "avg_volume": 2675625.0,
         "high_52w": 158.63,
         "low_52w": 88.15,
         "market_cap": null,
@@ -1063,318 +773,22 @@
       "spark": [
         [
           0,
-          115.66
+          123.81
         ],
         [
           5,
-          116.0
+          122.71
         ],
         [
           10,
-          116.68
+          122.66
         ],
         [
           15,
-          117.0
-        ],
-        [
-          20,
-          117.0
-        ],
-        [
-          25,
-          116.73
-        ],
-        [
-          30,
-          116.66
-        ],
-        [
-          35,
-          117.06
-        ],
-        [
-          40,
-          117.18
-        ],
-        [
-          45,
-          117.5
-        ],
-        [
-          50,
-          118.29
-        ],
-        [
-          55,
-          118.45
-        ],
-        [
-          60,
-          117.78
-        ],
-        [
-          65,
-          118.68
-        ],
-        [
-          70,
-          118.84
-        ],
-        [
-          75,
-          119.41
-        ],
-        [
-          80,
-          119.56
-        ],
-        [
-          85,
-          119.88
-        ],
-        [
-          90,
-          119.85
-        ],
-        [
-          95,
-          120.28
-        ],
-        [
-          100,
-          120.4
-        ],
-        [
-          105,
-          120.15
-        ],
-        [
-          110,
-          120.45
-        ],
-        [
-          115,
-          120.61
-        ],
-        [
-          120,
-          120.87
-        ],
-        [
-          125,
-          120.99
-        ],
-        [
-          130,
-          121.24
-        ],
-        [
-          135,
-          121.49
-        ],
-        [
-          140,
-          121.49
-        ],
-        [
-          145,
-          121.18
-        ],
-        [
-          150,
-          121.56
-        ],
-        [
-          155,
-          121.08
-        ],
-        [
-          160,
-          121.36
-        ],
-        [
-          165,
-          121.43
-        ],
-        [
-          170,
-          121.62
-        ],
-        [
-          175,
-          121.56
-        ],
-        [
-          180,
-          121.27
-        ],
-        [
-          185,
-          121.08
-        ],
-        [
-          190,
-          120.82
-        ],
-        [
-          195,
-          120.53
-        ],
-        [
-          200,
-          120.32
-        ],
-        [
-          205,
-          120.37
-        ],
-        [
-          210,
-          120.54
-        ],
-        [
-          215,
-          120.41
-        ],
-        [
-          220,
-          120.47
-        ],
-        [
-          225,
-          120.55
-        ],
-        [
-          230,
-          120.45
-        ],
-        [
-          235,
-          120.65
-        ],
-        [
-          240,
-          120.73
-        ],
-        [
-          245,
-          120.49
-        ],
-        [
-          250,
-          120.63
-        ],
-        [
-          255,
-          120.66
-        ],
-        [
-          260,
-          120.74
-        ],
-        [
-          265,
-          120.9
-        ],
-        [
-          270,
-          120.83
-        ],
-        [
-          275,
-          120.74
-        ],
-        [
-          280,
-          120.54
-        ],
-        [
-          285,
-          120.6
-        ],
-        [
-          290,
-          120.45
-        ],
-        [
-          295,
-          120.65
-        ],
-        [
-          300,
-          120.56
-        ],
-        [
-          305,
-          120.58
-        ],
-        [
-          310,
-          120.87
-        ],
-        [
-          315,
-          120.85
-        ],
-        [
-          320,
-          121.04
-        ],
-        [
-          325,
-          121.18
-        ],
-        [
-          330,
-          121.12
-        ],
-        [
-          335,
-          121.08
-        ],
-        [
-          340,
-          120.99
-        ],
-        [
-          345,
-          120.71
-        ],
-        [
-          350,
-          120.65
-        ],
-        [
-          355,
-          120.86
-        ],
-        [
-          360,
-          120.93
-        ],
-        [
-          365,
-          121.04
-        ],
-        [
-          370,
-          120.95
-        ],
-        [
-          375,
-          120.75
-        ],
-        [
-          380,
-          121.06
-        ],
-        [
-          385,
-          121.16
+          122.88
         ]
       ],
-      "spark_base": 116.11
+      "spark_base": 121.18
     },
     "NVDA": {
       "symbol": "NVDA",
@@ -1382,21 +796,21 @@
       "name": "NVIDIA Corporation",
       "long_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "price": 141.22,
-      "prev_close": 137.77,
-      "change": 3.45,
-      "change_pct": 2.5,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 142.2,
+      "prev_close": 141.22,
+      "change": 0.98,
+      "change_pct": 0.69,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 137.65,
-        "day_high": 141.72,
-        "day_low": 134.57,
-        "volume": 375444553.0,
-        "avg_volume": 221851101.0,
+        "open": 145.01,
+        "day_high": 145.93,
+        "day_low": 141.15,
+        "volume": 52151431.0,
+        "avg_volume": 226095474.0,
         "high_52w": 243.37,
         "low_52w": 118.25,
-        "market_cap": 3389279961088.0,
+        "market_cap": 3412800045056.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -1406,318 +820,22 @@
       "spark": [
         [
           0,
-          135.99
+          144.27
         ],
         [
           5,
-          136.14
+          141.75
         ],
         [
           10,
-          136.34
+          141.96
         ],
         [
           15,
-          135.56
-        ],
-        [
-          20,
-          135.52
-        ],
-        [
-          25,
-          135.76
-        ],
-        [
-          30,
-          135.51
-        ],
-        [
-          35,
-          135.42
-        ],
-        [
-          40,
-          135.31
-        ],
-        [
-          45,
-          135.15
-        ],
-        [
-          50,
-          136.16
-        ],
-        [
-          55,
-          136.33
-        ],
-        [
-          60,
-          135.67
-        ],
-        [
-          65,
-          136.43
-        ],
-        [
-          70,
-          136.58
-        ],
-        [
-          75,
-          136.65
-        ],
-        [
-          80,
-          136.88
-        ],
-        [
-          85,
-          136.69
-        ],
-        [
-          90,
-          136.73
-        ],
-        [
-          95,
-          137.46
-        ],
-        [
-          100,
-          137.53
-        ],
-        [
-          105,
-          137.48
-        ],
-        [
-          110,
-          137.25
-        ],
-        [
-          115,
-          137.44
-        ],
-        [
-          120,
-          137.91
-        ],
-        [
-          125,
-          137.87
-        ],
-        [
-          130,
-          137.87
-        ],
-        [
-          135,
-          138.27
-        ],
-        [
-          140,
-          138.43
-        ],
-        [
-          145,
-          138.25
-        ],
-        [
-          150,
-          139.04
-        ],
-        [
-          155,
-          138.67
-        ],
-        [
-          160,
-          139.01
-        ],
-        [
-          165,
-          139.52
-        ],
-        [
-          170,
-          139.58
-        ],
-        [
-          175,
-          139.45
-        ],
-        [
-          180,
-          139.66
-        ],
-        [
-          185,
-          139.63
-        ],
-        [
-          190,
-          139.31
-        ],
-        [
-          195,
-          139.05
-        ],
-        [
-          200,
-          138.81
-        ],
-        [
-          205,
-          138.74
-        ],
-        [
-          210,
-          139.01
-        ],
-        [
-          215,
-          138.96
-        ],
-        [
-          220,
-          139.1
-        ],
-        [
-          225,
-          139.23
-        ],
-        [
-          230,
-          139.17
-        ],
-        [
-          235,
-          139.16
-        ],
-        [
-          240,
-          139.2
-        ],
-        [
-          245,
-          138.92
-        ],
-        [
-          250,
-          139.03
-        ],
-        [
-          255,
-          138.9
-        ],
-        [
-          260,
-          138.95
-        ],
-        [
-          265,
-          139.21
-        ],
-        [
-          270,
-          139.11
-        ],
-        [
-          275,
-          138.93
-        ],
-        [
-          280,
-          138.78
-        ],
-        [
-          285,
-          138.76
-        ],
-        [
-          290,
-          138.86
-        ],
-        [
-          295,
-          139.2
-        ],
-        [
-          300,
-          139.19
-        ],
-        [
-          305,
-          139.2
-        ],
-        [
-          310,
-          139.34
-        ],
-        [
-          315,
-          139.37
-        ],
-        [
-          320,
-          139.54
-        ],
-        [
-          325,
-          139.91
-        ],
-        [
-          330,
-          140.1
-        ],
-        [
-          335,
-          140.24
-        ],
-        [
-          340,
-          140.18
-        ],
-        [
-          345,
-          139.83
-        ],
-        [
-          350,
-          139.96
-        ],
-        [
-          355,
-          140.1
-        ],
-        [
-          360,
-          140.11
-        ],
-        [
-          365,
-          140.01
-        ],
-        [
-          370,
-          139.87
-        ],
-        [
-          375,
-          139.89
-        ],
-        [
-          380,
-          140.47
-        ],
-        [
-          385,
-          141.23
+          142.17
         ]
       ],
-      "spark_base": 137.77
+      "spark_base": 141.22
     },
     "AMZN": {
       "symbol": "AMZN",
@@ -1725,21 +843,21 @@
       "name": "Amazon.com, Inc.",
       "long_name": "Amazon.com, Inc.",
       "exchange": "NasdaqGS",
-      "price": 264.38,
-      "prev_close": 259.43,
-      "change": 4.95,
-      "change_pct": 1.91,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 267.95,
+      "prev_close": 264.38,
+      "change": 3.57,
+      "change_pct": 1.35,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 260.82,
-        "day_high": 266.7,
-        "day_low": 258.89,
-        "volume": 89533887.0,
-        "avg_volume": 43108720.0,
+        "open": 268.06,
+        "day_high": 269.54,
+        "day_low": 267.54,
+        "volume": 4519459.0,
+        "avg_volume": 43848882.0,
         "high_52w": 287.2,
         "low_52w": 196.0,
-        "market_cap": 2858777575424.0,
+        "market_cap": 2897434116096.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -1749,318 +867,22 @@
       "spark": [
         [
           0,
-          259.73
+          269.27
         ],
         [
           5,
-          260.07
+          268.89
         ],
         [
           10,
-          259.91
+          268.07
         ],
         [
           15,
-          260.51
-        ],
-        [
-          20,
-          261.54
-        ],
-        [
-          25,
-          261.75
-        ],
-        [
-          30,
-          262.24
-        ],
-        [
-          35,
-          262.75
-        ],
-        [
-          40,
-          263.2
-        ],
-        [
-          45,
-          263.55
-        ],
-        [
-          50,
-          264.4
-        ],
-        [
-          55,
-          264.85
-        ],
-        [
-          60,
-          264.08
-        ],
-        [
-          65,
-          264.54
-        ],
-        [
-          70,
-          264.48
-        ],
-        [
-          75,
-          264.92
-        ],
-        [
-          80,
-          265.14
-        ],
-        [
-          85,
-          264.99
-        ],
-        [
-          90,
-          265.07
-        ],
-        [
-          95,
-          265.71
-        ],
-        [
-          100,
-          265.63
-        ],
-        [
-          105,
-          265.33
-        ],
-        [
-          110,
-          265.55
-        ],
-        [
-          115,
-          265.67
-        ],
-        [
-          120,
-          266.02
-        ],
-        [
-          125,
-          265.95
-        ],
-        [
-          130,
-          266.02
-        ],
-        [
-          135,
-          266.31
-        ],
-        [
-          140,
-          266.21
-        ],
-        [
-          145,
-          265.86
-        ],
-        [
-          150,
-          266.11
-        ],
-        [
-          155,
-          265.85
-        ],
-        [
-          160,
-          266.1
-        ],
-        [
-          165,
-          266.02
-        ],
-        [
-          170,
-          266.21
-        ],
-        [
-          175,
-          266.02
-        ],
-        [
-          180,
-          265.85
-        ],
-        [
-          185,
-          265.39
-        ],
-        [
-          190,
-          265.23
-        ],
-        [
-          195,
-          265.02
-        ],
-        [
-          200,
-          265.18
-        ],
-        [
-          205,
-          265.29
-        ],
-        [
-          210,
-          265.87
-        ],
-        [
-          215,
-          265.79
-        ],
-        [
-          220,
-          265.95
-        ],
-        [
-          225,
-          266.02
-        ],
-        [
-          230,
-          266.03
-        ],
-        [
-          235,
-          266.1
-        ],
-        [
-          240,
-          266.07
-        ],
-        [
-          245,
-          265.84
-        ],
-        [
-          250,
-          265.95
-        ],
-        [
-          255,
-          266.21
-        ],
-        [
-          260,
-          266.26
-        ],
-        [
-          265,
-          266.42
-        ],
-        [
-          270,
-          266.28
-        ],
-        [
-          275,
-          266.36
-        ],
-        [
-          280,
-          266.24
-        ],
-        [
-          285,
-          266.11
-        ],
-        [
-          290,
-          266.25
-        ],
-        [
-          295,
-          266.3
-        ],
-        [
-          300,
-          266.17
-        ],
-        [
-          305,
-          266.18
-        ],
-        [
-          310,
-          266.18
-        ],
-        [
-          315,
-          266.66
-        ],
-        [
-          320,
-          266.46
-        ],
-        [
-          325,
-          266.42
-        ],
-        [
-          330,
-          265.82
-        ],
-        [
-          335,
-          265.7
-        ],
-        [
-          340,
-          265.67
-        ],
-        [
-          345,
-          265.23
-        ],
-        [
-          350,
-          265.23
-        ],
-        [
-          355,
-          265.26
-        ],
-        [
-          360,
-          265.0
-        ],
-        [
-          365,
-          265.01
-        ],
-        [
-          370,
-          265.23
-        ],
-        [
-          375,
-          264.95
-        ],
-        [
-          380,
-          265.33
-        ],
-        [
-          385,
-          264.71
+          267.89
         ]
       ],
-      "spark_base": 259.43
+      "spark_base": 264.38
     },
     "NDAQ": {
       "symbol": "NDAQ",
@@ -2068,21 +890,21 @@
       "name": "Nasdaq, Inc.",
       "long_name": "Nasdaq, Inc.",
       "exchange": "NasdaqGS",
-      "price": 112.26,
-      "prev_close": 110.45,
-      "change": 1.81,
-      "change_pct": 1.64,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 113.22,
+      "prev_close": 112.26,
+      "change": 0.96,
+      "change_pct": 0.86,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 110.95,
-        "day_high": 113.61,
-        "day_low": 110.78,
-        "volume": 6352041.0,
-        "avg_volume": 3460319.0,
+        "open": 112.83,
+        "day_high": 113.23,
+        "day_low": 112.57,
+        "volume": 89641.0,
+        "avg_volume": 3522087.0,
         "high_52w": 117.92,
         "low_52w": 76.55,
-        "market_cap": 62300119040.0,
+        "market_cap": 62832881664.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2092,318 +914,22 @@
       "spark": [
         [
           0,
-          110.94
+          113.01
         ],
         [
           5,
-          111.39
+          112.82
         ],
         [
           10,
-          111.78
-        ],
-        [
-          15,
-          112.07
-        ],
-        [
-          20,
-          112.08
-        ],
-        [
-          25,
-          111.86
-        ],
-        [
-          30,
-          111.76
-        ],
-        [
-          35,
-          111.96
-        ],
-        [
-          40,
-          111.9
-        ],
-        [
-          45,
-          112.01
-        ],
-        [
-          50,
-          112.15
-        ],
-        [
-          55,
-          112.41
-        ],
-        [
-          60,
-          112.16
-        ],
-        [
-          65,
-          112.35
-        ],
-        [
-          70,
-          112.41
-        ],
-        [
-          75,
-          112.46
-        ],
-        [
-          80,
-          112.63
-        ],
-        [
-          85,
-          112.85
-        ],
-        [
-          90,
-          112.83
-        ],
-        [
-          95,
-          112.92
-        ],
-        [
-          100,
-          113.17
-        ],
-        [
-          105,
-          113.15
-        ],
-        [
-          110,
-          113.33
-        ],
-        [
-          115,
-          113.49
-        ],
-        [
-          120,
-          113.46
-        ],
-        [
-          125,
-          113.37
-        ],
-        [
-          130,
-          113.42
-        ],
-        [
-          135,
-          113.49
-        ],
-        [
-          140,
           113.22
         ],
         [
-          145,
-          113.23
-        ],
-        [
-          150,
-          113.29
-        ],
-        [
-          155,
-          113.43
-        ],
-        [
-          160,
-          113.51
-        ],
-        [
-          165,
-          113.48
-        ],
-        [
-          170,
-          113.5
-        ],
-        [
-          175,
-          113.55
-        ],
-        [
-          180,
-          113.54
-        ],
-        [
-          185,
-          113.29
-        ],
-        [
-          190,
-          113.16
-        ],
-        [
-          195,
-          113.11
-        ],
-        [
-          200,
-          113.01
-        ],
-        [
-          205,
-          113.15
-        ],
-        [
-          210,
-          113.15
-        ],
-        [
-          215,
-          113.04
-        ],
-        [
-          220,
-          113.03
-        ],
-        [
-          225,
-          113.17
-        ],
-        [
-          230,
-          113.13
-        ],
-        [
-          235,
-          113.16
-        ],
-        [
-          240,
-          113.12
-        ],
-        [
-          245,
-          113.07
-        ],
-        [
-          250,
-          113.07
-        ],
-        [
-          255,
-          112.99
-        ],
-        [
-          260,
-          113.01
-        ],
-        [
-          265,
-          112.86
-        ],
-        [
-          270,
-          112.64
-        ],
-        [
-          275,
-          112.85
-        ],
-        [
-          280,
-          112.78
-        ],
-        [
-          285,
-          112.66
-        ],
-        [
-          290,
-          112.74
-        ],
-        [
-          295,
-          112.7
-        ],
-        [
-          300,
-          112.46
-        ],
-        [
-          305,
-          112.38
-        ],
-        [
-          310,
-          112.31
-        ],
-        [
-          315,
-          112.31
-        ],
-        [
-          320,
-          112.34
-        ],
-        [
-          325,
-          112.39
-        ],
-        [
-          330,
-          112.5
-        ],
-        [
-          335,
-          112.51
-        ],
-        [
-          340,
-          112.51
-        ],
-        [
-          345,
-          112.42
-        ],
-        [
-          350,
-          112.39
-        ],
-        [
-          355,
-          112.43
-        ],
-        [
-          360,
-          112.64
-        ],
-        [
-          365,
-          112.7
-        ],
-        [
-          370,
-          112.69
-        ],
-        [
-          375,
-          112.62
-        ],
-        [
-          380,
-          112.44
-        ],
-        [
-          385,
-          112.3
+          15,
+          113.22
         ]
       ],
-      "spark_base": 110.45
+      "spark_base": 112.26
     },
     "TSLA": {
       "symbol": "TSLA",
@@ -2411,21 +937,21 @@
       "name": "Tesla, Inc.",
       "long_name": "Tesla, Inc.",
       "exchange": "NasdaqGS",
-      "price": 393.33,
-      "prev_close": 376.03,
-      "change": 17.3,
-      "change_pct": 4.6,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 399.3,
+      "prev_close": 393.33,
+      "change": 5.97,
+      "change_pct": 1.52,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 375.46,
-        "day_high": 393.82,
-        "day_low": 374.59,
-        "volume": 57128895.0,
-        "avg_volume": 36172215.0,
+        "open": 401.52,
+        "day_high": 406.2,
+        "day_low": 398.6,
+        "volume": 5509337.0,
+        "avg_volume": 36499411.0,
         "high_52w": 498.83,
         "low_52w": 297.38,
-        "market_cap": 1554738315264.0,
+        "market_cap": 1578336256000.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2435,340 +961,44 @@
       "spark": [
         [
           0,
-          377.42
+          402.0
         ],
         [
           5,
-          381.52
+          399.57
         ],
         [
           10,
-          386.95
+          399.63
         ],
         [
           15,
-          391.29
-        ],
-        [
-          20,
-          389.19
-        ],
-        [
-          25,
-          388.54
-        ],
-        [
-          30,
-          387.46
-        ],
-        [
-          35,
-          387.17
-        ],
-        [
-          40,
-          388.76
-        ],
-        [
-          45,
-          387.56
-        ],
-        [
-          50,
-          388.52
-        ],
-        [
-          55,
-          388.62
-        ],
-        [
-          60,
-          385.51
-        ],
-        [
-          65,
-          387.09
-        ],
-        [
-          70,
-          387.82
-        ],
-        [
-          75,
-          388.98
-        ],
-        [
-          80,
-          388.11
-        ],
-        [
-          85,
-          388.33
-        ],
-        [
-          90,
-          389.52
-        ],
-        [
-          95,
-          391.58
-        ],
-        [
-          100,
-          392.31
-        ],
-        [
-          105,
-          391.0
-        ],
-        [
-          110,
-          391.37
-        ],
-        [
-          115,
-          390.83
-        ],
-        [
-          120,
-          390.37
-        ],
-        [
-          125,
-          390.16
-        ],
-        [
-          130,
-          390.85
-        ],
-        [
-          135,
-          391.38
-        ],
-        [
-          140,
-          391.34
-        ],
-        [
-          145,
-          390.96
-        ],
-        [
-          150,
-          391.89
-        ],
-        [
-          155,
-          391.49
-        ],
-        [
-          160,
-          391.93
-        ],
-        [
-          165,
-          392.61
-        ],
-        [
-          170,
-          393.1
-        ],
-        [
-          175,
-          391.7
-        ],
-        [
-          180,
-          391.46
-        ],
-        [
-          185,
-          391.1
-        ],
-        [
-          190,
-          390.73
-        ],
-        [
-          195,
-          390.31
-        ],
-        [
-          200,
-          390.11
-        ],
-        [
-          205,
-          390.33
-        ],
-        [
-          210,
-          390.59
-        ],
-        [
-          215,
-          390.35
-        ],
-        [
-          220,
-          390.53
-        ],
-        [
-          225,
-          389.57
-        ],
-        [
-          230,
-          389.5
-        ],
-        [
-          235,
-          389.38
-        ],
-        [
-          240,
-          389.65
-        ],
-        [
-          245,
-          388.99
-        ],
-        [
-          250,
-          388.61
-        ],
-        [
-          255,
-          388.48
-        ],
-        [
-          260,
-          388.43
-        ],
-        [
-          265,
-          389.22
-        ],
-        [
-          270,
-          388.38
-        ],
-        [
-          275,
-          388.92
-        ],
-        [
-          280,
-          388.89
-        ],
-        [
-          285,
-          388.73
-        ],
-        [
-          290,
-          388.54
-        ],
-        [
-          295,
-          389.0
-        ],
-        [
-          300,
-          388.56
-        ],
-        [
-          305,
-          388.69
-        ],
-        [
-          310,
-          388.9
-        ],
-        [
-          315,
-          389.02
-        ],
-        [
-          320,
-          388.97
-        ],
-        [
-          325,
-          389.16
-        ],
-        [
-          330,
-          388.9
-        ],
-        [
-          335,
-          389.1
-        ],
-        [
-          340,
-          389.01
-        ],
-        [
-          345,
-          389.0
-        ],
-        [
-          350,
-          389.17
-        ],
-        [
-          355,
-          389.34
-        ],
-        [
-          360,
-          389.38
-        ],
-        [
-          365,
-          388.64
-        ],
-        [
-          370,
-          388.37
-        ],
-        [
-          375,
-          388.36
-        ],
-        [
-          380,
-          391.61
-        ],
-        [
-          385,
-          393.33
+          399.21
         ]
       ],
-      "spark_base": 376.03
+      "spark_base": 393.33
     },
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
-      "price": 155.07,
-      "prev_close": 137.5,
-      "change": 17.57,
-      "change_pct": 12.78,
-      "quote_time_et": "2026-12-18 16:00 ET",
-      "market_state": "POSTPOST",
+      "price": 142.12,
+      "prev_close": 155.07,
+      "change": -12.95,
+      "change_pct": -8.35,
+      "quote_time_et": "2026-12-21 09:45 ET",
+      "market_state": "REGULAR",
       "stats": {
-        "open": 137.71,
-        "day_high": 155.99,
-        "day_low": 136.1,
-        "volume": 560163127.0,
-        "avg_volume": 221710600.0,
+        "open": 150.63,
+        "day_high": 150.71,
+        "day_low": 141.11,
+        "volume": 43148748.0,
+        "avg_volume": 238013176.0,
         "high_52w": 155.99,
         "low_52w": 73.85,
-        "market_cap": 2072765399040.0,
+        "market_cap": 1899667128320.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2778,318 +1008,22 @@
       "spark": [
         [
           0,
-          138.19
+          146.59
         ],
         [
           5,
-          139.27
+          142.78
         ],
         [
           10,
-          140.58
+          142.05
         ],
         [
           15,
-          140.4
-        ],
-        [
-          20,
-          139.94
-        ],
-        [
-          25,
-          139.65
-        ],
-        [
-          30,
-          141.07
-        ],
-        [
-          35,
-          141.7
-        ],
-        [
-          40,
-          142.32
-        ],
-        [
-          45,
-          142.56
-        ],
-        [
-          50,
-          143.09
-        ],
-        [
-          55,
-          143.5
-        ],
-        [
-          60,
-          143.19
-        ],
-        [
-          65,
-          143.63
-        ],
-        [
-          70,
-          144.01
-        ],
-        [
-          75,
-          143.44
-        ],
-        [
-          80,
-          143.73
-        ],
-        [
-          85,
-          142.57
-        ],
-        [
-          90,
-          143.16
-        ],
-        [
-          95,
-          143.37
-        ],
-        [
-          100,
-          143.09
-        ],
-        [
-          105,
-          142.75
-        ],
-        [
-          110,
-          143.45
-        ],
-        [
-          115,
-          143.61
-        ],
-        [
-          120,
-          143.16
-        ],
-        [
-          125,
-          143.47
-        ],
-        [
-          130,
-          143.82
-        ],
-        [
-          135,
-          143.8
-        ],
-        [
-          140,
-          143.74
-        ],
-        [
-          145,
-          143.79
-        ],
-        [
-          150,
-          143.48
-        ],
-        [
-          155,
-          143.21
-        ],
-        [
-          160,
-          143.23
-        ],
-        [
-          165,
-          143.49
-        ],
-        [
-          170,
-          143.61
-        ],
-        [
-          175,
-          143.65
-        ],
-        [
-          180,
-          143.59
-        ],
-        [
-          185,
-          143.81
-        ],
-        [
-          190,
-          144.22
-        ],
-        [
-          195,
-          143.67
-        ],
-        [
-          200,
-          143.99
-        ],
-        [
-          205,
-          143.63
-        ],
-        [
-          210,
-          143.98
-        ],
-        [
-          215,
-          143.99
-        ],
-        [
-          220,
-          144.34
-        ],
-        [
-          225,
-          144.68
-        ],
-        [
-          230,
-          144.67
-        ],
-        [
-          235,
-          144.99
-        ],
-        [
-          240,
-          145.47
-        ],
-        [
-          245,
-          144.9
-        ],
-        [
-          250,
-          144.94
-        ],
-        [
-          255,
-          144.63
-        ],
-        [
-          260,
-          144.99
-        ],
-        [
-          265,
-          144.31
-        ],
-        [
-          270,
-          144.56
-        ],
-        [
-          275,
-          144.77
-        ],
-        [
-          280,
-          145.15
-        ],
-        [
-          285,
-          145.87
-        ],
-        [
-          290,
-          146.16
-        ],
-        [
-          295,
-          146.38
-        ],
-        [
-          300,
-          145.67
-        ],
-        [
-          305,
-          146.16
-        ],
-        [
-          310,
-          146.43
-        ],
-        [
-          315,
-          146.42
-        ],
-        [
-          320,
-          146.71
-        ],
-        [
-          325,
-          146.16
-        ],
-        [
-          330,
-          147.48
-        ],
-        [
-          335,
-          146.96
-        ],
-        [
-          340,
-          146.49
-        ],
-        [
-          345,
-          146.97
-        ],
-        [
-          350,
-          146.84
-        ],
-        [
-          355,
-          147.67
-        ],
-        [
-          360,
-          148.48
-        ],
-        [
-          365,
-          148.84
-        ],
-        [
-          370,
-          148.46
-        ],
-        [
-          375,
-          146.12
-        ],
-        [
-          380,
-          151.77
-        ],
-        [
-          385,
-          155.18
+          142.26
         ]
       ],
-      "spark_base": 137.5
+      "spark_base": 155.07
     },
     "UPRO|2026-12-18|125|call": {
       "symbol": "UPRO|2026-12-18|125|call",
@@ -3097,336 +1031,38 @@
       "display": "UPRO 125C",
       "name": "UPRO Dec 18 2026 $125 call",
       "underlying": "UPRO",
-      "price": 0.075,
-      "prev_close": 0.03,
-      "change": 0.045,
-      "change_pct": 150.0,
+      "price": 0.0,
+      "prev_close": 0.1,
+      "change": -0.1,
+      "change_pct": -100.0,
       "held": true,
       "watch": false,
       "chart": "data/charts/UPRO_2026-12-18_125_CALL.json",
       "spark": [
         [
           0,
-          0.03
+          0.1
         ],
         [
           5,
-          0.03
+          0.1
         ],
         [
           10,
-          0.16
+          0.1
         ],
         [
           15,
-          0.16
-        ],
-        [
-          20,
-          0.05
-        ],
-        [
-          25,
-          0.05
-        ],
-        [
-          30,
-          0.05
-        ],
-        [
-          35,
-          0.05
-        ],
-        [
-          40,
-          0.05
-        ],
-        [
-          45,
-          0.05
-        ],
-        [
-          50,
-          0.05
-        ],
-        [
-          55,
-          0.05
-        ],
-        [
-          60,
-          0.05
-        ],
-        [
-          65,
-          0.05
-        ],
-        [
-          70,
-          0.05
-        ],
-        [
-          75,
-          0.05
-        ],
-        [
-          80,
-          0.05
-        ],
-        [
-          85,
-          0.05
-        ],
-        [
-          90,
-          0.05
-        ],
-        [
-          95,
-          0.05
-        ],
-        [
-          100,
-          0.05
-        ],
-        [
-          105,
-          0.05
-        ],
-        [
-          110,
-          0.05
-        ],
-        [
-          115,
-          0.05
-        ],
-        [
-          120,
-          0.02
-        ],
-        [
-          125,
-          0.02
-        ],
-        [
-          130,
-          0.02
-        ],
-        [
-          135,
-          0.02
-        ],
-        [
-          140,
-          0.04
-        ],
-        [
-          145,
-          0.04
-        ],
-        [
-          150,
-          0.03
-        ],
-        [
-          155,
-          0.03
-        ],
-        [
-          160,
-          0.03
-        ],
-        [
-          165,
-          0.03
-        ],
-        [
-          170,
-          0.03
-        ],
-        [
-          175,
-          0.03
-        ],
-        [
-          180,
-          0.03
-        ],
-        [
-          185,
-          0.03
-        ],
-        [
-          190,
-          0.03
-        ],
-        [
-          195,
-          0.03
-        ],
-        [
-          200,
-          0.03
-        ],
-        [
-          205,
-          0.03
-        ],
-        [
-          210,
-          0.03
-        ],
-        [
-          215,
-          0.03
-        ],
-        [
-          220,
-          0.03
-        ],
-        [
-          225,
-          0.03
-        ],
-        [
-          230,
-          0.03
-        ],
-        [
-          235,
-          0.03
-        ],
-        [
-          240,
-          0.03
-        ],
-        [
-          245,
-          0.03
-        ],
-        [
-          250,
-          0.03
-        ],
-        [
-          255,
-          0.03
-        ],
-        [
-          260,
-          0.03
-        ],
-        [
-          265,
-          0.03
-        ],
-        [
-          270,
-          0.03
-        ],
-        [
-          275,
-          0.03
-        ],
-        [
-          280,
-          0.03
-        ],
-        [
-          285,
-          0.03
-        ],
-        [
-          290,
-          0.03
-        ],
-        [
-          295,
-          0.03
-        ],
-        [
-          300,
-          0.03
-        ],
-        [
-          305,
-          0.03
-        ],
-        [
-          310,
-          0.03
-        ],
-        [
-          315,
-          0.03
-        ],
-        [
-          320,
-          0.03
-        ],
-        [
-          325,
-          0.03
-        ],
-        [
-          330,
-          0.03
-        ],
-        [
-          335,
-          0.03
-        ],
-        [
-          340,
-          0.03
-        ],
-        [
-          345,
-          0.03
-        ],
-        [
-          350,
-          0.03
-        ],
-        [
-          355,
-          0.03
-        ],
-        [
-          360,
-          0.03
-        ],
-        [
-          365,
-          0.03
-        ],
-        [
-          370,
           0.1
-        ],
-        [
-          375,
-          0.1
-        ],
-        [
-          380,
-          0.1
-        ],
-        [
-          385,
-          0.03
         ]
       ],
-      "spark_base": 0.03,
+      "spark_base": 0.1,
       "key": "UPRO|2026-12-18|125|call"
     }
   },
   "caveats": [
-    "UPRO Dec 18 2026 $125 call: Expiry 2026-12-18 not found in the UPRO option chain.",
-    "UPRO Dec 18 2026 $125 call: no live bid/ask right now (market closed or no quotes); using the last good bid/ask mid 0.07 from session 2026-12-14 (saved 2026-12-14 11:45:39 ET).",
-    "UPRO Dec 18 2026 $125 call: wide bid/ask (0.05 x 0.10); the mid-price mark is approximate.",
-    "Market not in regular session (Closed (after hours)): stocks valued at the regular-session close; extended-hours quotes are not used.",
+    "UPRO Dec 18 2026 $125 call: Option has expired - update data/holdings.json (assigned or expired worthless).",
+    "Next roll preview: No live bid/ask right now; using the last good 2027-01-15 chain from session 2026-12-18 (saved 2026-12-18 19:55:45 ET).",
     "Quotes from Yahoo Finance via yfinance (free, unofficial) and may be delayed ~15 minutes."
   ]
 }
