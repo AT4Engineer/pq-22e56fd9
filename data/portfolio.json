@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-21 21:38:04 ET",
-  "generated_at_iso": "2026-12-21T21:38:04-05:00",
+  "generated_at_et": "2026-12-21 21:38:59 ET",
+  "generated_at_iso": "2026-12-21T21:38:59-05:00",
   "trade_date": "2026-12-21",
   "quotes_as_of_et": "2026-12-21 16:00 ET",
   "market_state": "POSTPOST",
@@ -48,8 +48,8 @@
         }
       ],
       "quote_time_et": "2026-12-21 19:59 ET",
-      "as_of_et": "2026-12-21 21:38:04 ET",
-      "as_of_iso": "2026-12-21T21:38:04-05:00",
+      "as_of_et": "2026-12-21 21:38:59 ET",
+      "as_of_iso": "2026-12-21T21:38:59-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
