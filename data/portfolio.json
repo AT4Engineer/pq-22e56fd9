@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-23 19:40:40 ET",
-  "generated_at_iso": "2026-12-23T19:40:40-05:00",
+  "generated_at_et": "2026-12-23 19:55:41 ET",
+  "generated_at_iso": "2026-12-23T19:55:41-05:00",
   "trade_date": "2026-12-23",
   "quotes_as_of_et": "2026-12-23 16:00 ET",
   "market_state": "POST",
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 14376.86,
+      "total": 14333.03,
       "close_total": 14332.0,
-      "change": 44.86,
-      "change_pct": 0.31,
+      "change": 1.03,
+      "change_pct": 0.01,
       "option_liability": 0.0,
       "cash": 832.63,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 154.91,
-          "ext_price": 155.69,
-          "value": 1089.83,
-          "change": 5.46,
-          "change_pct": 0.5
+          "ext_price": 155.22,
+          "value": 1086.54,
+          "change": 2.17,
+          "change_pct": 0.2
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 124.15,
-          "ext_price": 124.54,
-          "value": 12454.4,
-          "change": 39.4,
-          "change_pct": 0.32
+          "ext_price": 124.14,
+          "value": 12413.86,
+          "change": -1.14,
+          "change_pct": -0.01
         }
       ],
-      "quote_time_et": "2026-12-23 19:37 ET",
-      "as_of_et": "2026-12-23 19:40:40 ET",
-      "as_of_iso": "2026-12-23T19:40:40-05:00",
+      "quote_time_et": "2026-12-23 19:55 ET",
+      "as_of_et": "2026-12-23 19:55:41 ET",
+      "as_of_iso": "2026-12-23T19:55:41-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -73,7 +73,7 @@
       "quote_time_et": "2026-12-23 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 155.69,
+      "ext_price": 155.22,
       "ext_label": "post-market",
       "share_pct": 7.57
     },
@@ -96,7 +96,7 @@
       "quote_time_et": "2026-12-23 16:00 ET",
       "market_state": "POST",
       "price_source": "regular-session close",
-      "ext_price": 124.54,
+      "ext_price": 124.14,
       "ext_label": "post-market",
       "share_pct": 86.62
     }
@@ -1564,7 +1564,7 @@
         ],
         [
           175,
-          136.59
+          136.58
         ],
         [
           180,
@@ -1751,7 +1751,7 @@
       "market_state": "POST",
       "stats": {
         "open": 273.1,
-        "day_high": 273.3,
+        "day_high": 273.33,
         "day_low": 270.01,
         "volume": 22760861.0,
         "avg_volume": 43846109.0,
@@ -2601,7 +2601,7 @@
         ],
         [
           185,
-          392.95
+          392.92
         ],
         [
           190,
@@ -2769,8 +2769,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC Class A Common Stock",
-      "long_name": "Anthropic, PBC Class A Common Stock",
+      "name": "Anthropic, PBC",
+      "long_name": "Anthropic, PBC",
       "exchange": "NasdaqGS",
       "price": 152.91,
       "prev_close": 137.85,
