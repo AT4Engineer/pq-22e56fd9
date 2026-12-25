@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-25 16:25:32 ET",
-  "generated_at_iso": "2026-12-25T16:25:32-05:00",
+  "generated_at_et": "2026-12-25 16:55:40 ET",
+  "generated_at_iso": "2026-12-25T16:55:40-05:00",
   "trade_date": "2026-12-24",
   "quotes_as_of_et": "2026-12-24 13:00 ET",
   "market_state": "CLOSED",
@@ -48,8 +48,8 @@
         }
       ],
       "quote_time_et": "2026-12-24 16:59 ET",
-      "as_of_et": "2026-12-25 16:25:32 ET",
-      "as_of_iso": "2026-12-25T16:25:32-05:00",
+      "as_of_et": "2026-12-25 16:55:40 ET",
+      "as_of_iso": "2026-12-25T16:55:40-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -1716,7 +1716,7 @@
       "stats": {
         "open": 399.0,
         "day_high": 399.41,
-        "day_low": 393.0,
+        "day_low": 393.03,
         "volume": 13762933.0,
         "avg_volume": 35649398.0,
         "high_52w": 489.09,
@@ -1903,8 +1903,8 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC",
-      "long_name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "long_name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NasdaqGS",
       "price": 157.05,
       "prev_close": 152.91,
