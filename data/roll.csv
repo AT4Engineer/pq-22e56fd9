@@ -1,6 +1,6 @@
 key,value,note
 current_contract,UPRO Dec 18 2026 $125 call,open short call
-current_mark,1.08,per share
+current_mark,0.085,per share
 current_bid,,per share
 current_ask,,per share
 buyback_ask,,cost to buy to close now at the ask (realistic fill)
@@ -8,15 +8,15 @@ buyback_mid,,cost to buy to close now at the mid
 premium_received,620.0,premium originally received (blank = not set)
 pl_if_closed,,premium received minus buyback at the ask
 deadline,Buy to close before 4:00 PM ET Fri Dec 18 to keep your shares,
-next_expiry,2027-01-15,next monthly expiry
-next_atm_strike,126.0,strike nearest the share price
-next_bid,3.5,per share
-next_ask,4.4,per share
-next_mid,3.95,per share
-est_premium,350.0,new premium at the bid (conservative)
+next_expiry,,next monthly expiry
+next_atm_strike,,strike nearest the share price
+next_bid,,per share
+next_ask,,per share
+next_mid,,per share
+est_premium,,new premium at the bid (conservative)
 net_roll,,new premium (bid) minus buyback (ask); negative = debit
-premium_pct,2.78,premium as % of share value
-annualized_pct,59.6,"premium %, annualized"
-breakeven,122.58,share price minus new premium
+premium_pct,,premium as % of share value
+annualized_pct,,"premium %, annualized"
+breakeven,,share price minus new premium
 premium_income_net,1156.47,all premiums received minus buybacks (recorded)
-as_of_et,2026-12-29 01:57:54 ET,
+as_of_et,2026-12-29 11:45:49 ET,
