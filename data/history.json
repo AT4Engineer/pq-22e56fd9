@@ -1417,9 +1417,9 @@
   },
   {
     "date": "2026-12-29",
-    "total": 14387.13,
-    "day_change": -26.79,
-    "day_change_pct": -0.19,
+    "total": 14390.13,
+    "day_change": -23.79,
+    "day_change_pct": -0.17,
     "cash": 832.63,
     "option_liability": 0.0,
     "option_mark": 0.0,
@@ -1433,10 +1433,10 @@
         "day_pct": 0.02
       },
       "UPRO": {
-        "value": 12473.0,
-        "day_pct": -1.07
+        "value": 12476.0,
+        "day_pct": -1.05
       }
     },
-    "updated_et": "2026-12-29 16:07:38 ET"
+    "updated_et": "2026-12-29 16:26:21 ET"
   }
 ]
