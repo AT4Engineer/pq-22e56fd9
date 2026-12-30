@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-30 14:45:56 ET",
-  "generated_at_iso": "2026-12-30T14:45:56-05:00",
+  "generated_at_et": "2026-12-30 15:00:50 ET",
+  "generated_at_iso": "2026-12-30T15:00:50-05:00",
   "trade_date": "2026-12-30",
-  "quotes_as_of_et": "2026-12-30 14:45 ET",
+  "quotes_as_of_et": "2026-12-30 15:00 ET",
   "market_state": "REGULAR",
   "market_label": "Market open",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
-    "total": 13931.16,
+    "total": 13929.56,
     "prev_total": 14390.13,
-    "day_change": -458.97,
-    "day_change_pct": -3.19,
-    "stocks_value": 13098.53,
+    "day_change": -460.57,
+    "day_change_pct": -3.2,
+    "stocks_value": 13096.93,
     "cash": 832.63,
     "cash_share_pct": 5.98,
     "option_liability": 0.0,
@@ -64,41 +64,41 @@
       "long_name": "Space Exploration Technologies Corp.",
       "exchange": "Nasdaq",
       "shares": 7,
-      "price": 149.36,
+      "price": 149.71,
       "prev_close": 154.5,
-      "day_change_per_share": -5.14,
-      "day_change": -35.98,
-      "day_change_pct": -3.33,
-      "value": 1045.52,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "day_change_per_share": -4.79,
+      "day_change": -33.56,
+      "day_change_pct": -3.1,
+      "value": 1047.94,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "price_source": "live regular session",
       "ext_price": null,
       "ext_label": "",
-      "share_pct": 7.5
+      "share_pct": 7.52
     },
     {
       "avg_cost": 154.155,
       "cost_basis": 15415.5,
-      "unrealized": -3362.49,
-      "unrealized_pct": -21.81,
+      "unrealized": -3366.5,
+      "unrealized_pct": -21.84,
       "symbol": "UPRO",
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
       "shares": 100,
-      "price": 120.53,
+      "price": 120.49,
       "prev_close": 124.76,
-      "day_change_per_share": -4.23,
-      "day_change": -422.99,
-      "day_change_pct": -3.39,
-      "value": 12053.01,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "day_change_per_share": -4.27,
+      "day_change": -427.0,
+      "day_change_pct": -3.42,
+      "value": 12049.0,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "price_source": "live regular session",
       "ext_price": null,
       "ext_label": "",
-      "share_pct": 86.52
+      "share_pct": 86.5
     }
   ],
   "options": [
@@ -118,9 +118,9 @@
       "expiry_close_iso": "2026-12-18T16:00:00-05:00",
       "dte": -12,
       "expired": true,
-      "spot": 120.53,
-      "distance": -4.47,
-      "distance_pct": -3.58,
+      "spot": 120.49,
+      "distance": -4.51,
+      "distance_pct": -3.61,
       "status": "OTM",
       "itm": false,
       "covered": true,
@@ -526,9 +526,9 @@
     },
     {
       "date": "2026-12-30",
-      "total": 13931.16,
-      "day_change": -458.97,
-      "day_change_pct": -3.19
+      "total": 13929.56,
+      "day_change": -460.57,
+      "day_change_pct": -3.2
     }
   ],
   "watchlist": [
@@ -590,7 +590,7 @@
       "expiry": "2026-12-18",
       "contracts": 1,
       "multiplier": 100,
-      "spot": 120.53,
+      "spot": 120.49,
       "itm": false,
       "mark": 0.0,
       "bid": null,
@@ -614,18 +614,31 @@
       "expiry": "2027-01-15",
       "expiry_label": "Fri Jan 15 2027",
       "days": 16,
-      "spot": 120.53,
+      "spot": 120.49,
       "contracts": 1,
       "multiplier": 100,
       "quote_note": null,
       "strikes": [
+        {
+          "strike": 118.0,
+          "contract": "UPRO270115C00118000",
+          "bid": 5.1,
+          "ask": 6.9,
+          "last": 8.38,
+          "iv": 0.5425,
+          "oi": 55.0,
+          "volume": 7.0,
+          "last_trade_et": "2026-12-21 09:56 ET",
+          "mid": 6.0,
+          "atm": false
+        },
         {
           "strike": 119.0,
           "contract": "UPRO270115C00119000",
           "bid": 4.6,
           "ask": 6.3,
           "last": 4.9,
-          "iv": 0.5337,
+          "iv": 0.536,
           "oi": 5.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-18 10:03 ET",
@@ -636,76 +649,63 @@
           "strike": 120.0,
           "contract": "UPRO270115C00120000",
           "bid": 4.1,
-          "ask": 4.7,
+          "ask": 4.4,
           "last": 4.9,
-          "iv": 0.428,
+          "iv": 0.401,
           "oi": 894.0,
           "volume": 32.0,
           "last_trade_et": "2026-12-30 13:22 ET",
-          "mid": 4.4,
-          "atm": false
+          "mid": 4.25,
+          "atm": true
         },
         {
           "strike": 121.0,
           "contract": "UPRO270115C00121000",
           "bid": 3.5,
-          "ask": 5.2,
+          "ask": 5.1,
           "last": 6.5,
-          "iv": 0.5227,
+          "iv": 0.5149,
           "oi": 11.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-29 12:54 ET",
-          "mid": 4.35,
-          "atm": true
+          "mid": 4.3,
+          "atm": false
         },
         {
           "strike": 122.0,
           "contract": "UPRO270115C00122000",
           "bid": 2.95,
-          "ask": 4.8,
+          "ask": 4.6,
           "last": 6.3,
-          "iv": 0.5273,
+          "iv": 0.51,
           "oi": 39.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-28 13:23 ET",
-          "mid": 3.875,
-          "atm": false
-        },
-        {
-          "strike": 123.0,
-          "contract": "UPRO270115C00123000",
-          "bid": 2.65,
-          "ask": 3.7,
-          "last": 3.6,
-          "iv": 0.4614,
-          "oi": 47.0,
-          "volume": 4.0,
-          "last_trade_et": "2026-12-30 11:26 ET",
-          "mid": 3.175,
+          "mid": 3.775,
           "atm": false
         }
       ],
-      "atm_strike": 121.0,
-      "contract": "UPRO270115C00121000",
-      "bid": 3.5,
-      "ask": 5.2,
-      "mid": 4.35,
-      "last": 6.5,
-      "iv": 0.5227,
-      "oi": 11.0,
-      "volume": 2.0,
-      "last_trade_et": "2026-12-29 12:54 ET",
-      "est_premium": 350.0,
+      "atm_strike": 120.0,
+      "contract": "UPRO270115C00120000",
+      "bid": 4.1,
+      "ask": 4.4,
+      "mid": 4.25,
+      "last": 4.9,
+      "iv": 0.401,
+      "oi": 894.0,
+      "volume": 32.0,
+      "last_trade_et": "2026-12-30 13:22 ET",
+      "est_premium": 410.0,
       "net_roll": null,
-      "premium_pct": 2.9,
-      "annualized_pct": 66.2,
-      "breakeven": 117.03,
-      "called_away_value": 12100.0,
-      "max_gain_vs_today": 396.99,
-      "above_text": "Above $121 on Fri Jan 15 2027: the call is in the money. Buy it back before 4:00 PM ET to keep the shares and roll again (it costs more the higher UPRO is), or let the 100 shares be sold at $121 ($12,100.00). You keep $350.00 either way.",
-      "below_text": "Below $121: the call expires worthless. You keep $350.00 and the 100 shares, which are worth less if UPRO fell.",
+      "premium_pct": 3.4,
+      "annualized_pct": 77.6,
+      "breakeven": 116.39,
+      "called_away_value": 12000.0,
+      "max_gain_vs_today": 361.0,
+      "above_text": "Above $120 on Fri Jan 15 2027: the call is in the money. Buy it back before 4:00 PM ET to keep the shares and roll again (it costs more the higher UPRO is), or let the 100 shares be sold at $120 ($12,000.00). You keep $410.00 either way.",
+      "below_text": "Below $120: the call expires worthless. You keep $410.00 and the 100 shares, which are worth less if UPRO fell.",
       "underlying": "UPRO",
-      "quote_time_et": "2026-12-30 14:45 ET"
+      "quote_time_et": "2026-12-30 15:00 ET"
     },
     "dividends": [
       {
@@ -738,21 +738,21 @@
       "name": "SpaceX",
       "long_name": "Space Exploration Technologies Corp.",
       "exchange": "Nasdaq",
-      "price": 149.36,
+      "price": 149.71,
       "prev_close": 154.5,
-      "change": -5.14,
-      "change_pct": -3.33,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": -4.79,
+      "change_pct": -3.1,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 154.49,
         "day_high": 155.24,
         "day_low": 148.19,
-        "volume": 70259145.0,
+        "volume": 71925018.0,
         "avg_volume": 105861872.0,
         "high_52w": 225.64,
         "low_52w": 104.83,
-        "market_cap": 2028467781632.0,
+        "market_cap": 2033153212416.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -1014,7 +1014,19 @@
         ],
         [
           315,
-          149.32
+          149.51
+        ],
+        [
+          320,
+          149.79
+        ],
+        [
+          325,
+          149.96
+        ],
+        [
+          330,
+          149.71
         ]
       ],
       "spark_base": 154.5
@@ -1025,17 +1037,17 @@
       "name": "ProShares UltraPro S&P 500 (3x)",
       "long_name": "ProShares UltraPro S&P500",
       "exchange": "NYSE Arca",
-      "price": 120.53,
+      "price": 120.49,
       "prev_close": 124.76,
-      "change": -4.23,
-      "change_pct": -3.39,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": -4.27,
+      "change_pct": -3.42,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 124.81,
         "day_high": 125.1,
         "day_low": 120.03,
-        "volume": 1316930.0,
+        "volume": 1437018.0,
         "avg_volume": 2710538.0,
         "high_52w": 158.63,
         "low_52w": 88.15,
@@ -1301,7 +1313,19 @@
         ],
         [
           315,
-          120.53
+          120.59
+        ],
+        [
+          320,
+          120.73
+        ],
+        [
+          325,
+          120.78
+        ],
+        [
+          330,
+          120.49
         ]
       ],
       "spark_base": 124.76
@@ -1312,21 +1336,21 @@
       "name": "NVIDIA Corporation",
       "long_name": "NVIDIA Corporation",
       "exchange": "NasdaqGS",
-      "price": 135.79,
+      "price": 135.9,
       "prev_close": 140.11,
-      "change": -4.32,
-      "change_pct": -3.08,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": -4.22,
+      "change_pct": -3.01,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 140.39,
         "day_high": 140.48,
         "day_low": 135.24,
-        "volume": 107899725.0,
+        "volume": 111839607.0,
         "avg_volume": 235003253.0,
         "high_52w": 243.37,
         "low_52w": 118.25,
-        "market_cap": 3258959790080.0,
+        "market_cap": 3261480042496.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -1588,7 +1612,19 @@
         ],
         [
           315,
-          135.79
+          135.98
+        ],
+        [
+          320,
+          136.03
+        ],
+        [
+          325,
+          136.02
+        ],
+        [
+          330,
+          135.89
         ]
       ],
       "spark_base": 140.11
@@ -1599,21 +1635,21 @@
       "name": "Amazon.com, Inc.",
       "long_name": "Amazon.com, Inc.",
       "exchange": "NasdaqGS",
-      "price": 270.69,
+      "price": 270.66,
       "prev_close": 273.99,
-      "change": -3.3,
-      "change_pct": -1.2,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": -3.33,
+      "change_pct": -1.22,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 274.22,
         "day_high": 275.43,
         "day_low": 269.94,
-        "volume": 12808067.0,
+        "volume": 13172183.0,
         "avg_volume": 42901240.0,
         "high_52w": 287.2,
         "low_52w": 196.0,
-        "market_cap": 2927008415744.0,
+        "market_cap": 2926683881472.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -1875,7 +1911,19 @@
         ],
         [
           315,
-          270.71
+          270.76
+        ],
+        [
+          320,
+          270.84
+        ],
+        [
+          325,
+          270.84
+        ],
+        [
+          330,
+          270.66
         ]
       ],
       "spark_base": 273.99
@@ -1886,21 +1934,21 @@
       "name": "Nasdaq, Inc.",
       "long_name": "Nasdaq, Inc.",
       "exchange": "NasdaqGS",
-      "price": 115.19,
+      "price": 115.31,
       "prev_close": 115.51,
-      "change": -0.32,
-      "change_pct": -0.28,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": -0.2,
+      "change_pct": -0.18,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 115.51,
         "day_high": 116.26,
         "day_low": 114.84,
-        "volume": 775510.0,
+        "volume": 803627.0,
         "avg_volume": 3419351.0,
         "high_52w": 117.92,
         "low_52w": 76.55,
-        "market_cap": 63926161408.0,
+        "market_cap": 63989981184.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2162,7 +2210,19 @@
         ],
         [
           315,
-          115.19
+          115.26
+        ],
+        [
+          320,
+          115.3
+        ],
+        [
+          325,
+          115.34
+        ],
+        [
+          330,
+          115.31
         ]
       ],
       "spark_base": 115.51
@@ -2173,21 +2233,21 @@
       "name": "Tesla, Inc.",
       "long_name": "Tesla, Inc.",
       "exchange": "NasdaqGS",
-      "price": 383.8,
+      "price": 384.39,
       "prev_close": 384.24,
-      "change": -0.44,
-      "change_pct": -0.11,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": 0.15,
+      "change_pct": 0.04,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 388.0,
         "day_high": 390.5,
         "day_low": 382.33,
-        "volume": 12800397.0,
+        "volume": 13392104.0,
         "avg_volume": 35037577.0,
         "high_52w": 458.34,
         "low_52w": 297.38,
-        "market_cap": 1517068484608.0,
+        "market_cap": 1519400648704.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2449,7 +2509,19 @@
         ],
         [
           315,
-          383.86
+          383.85
+        ],
+        [
+          320,
+          384.83
+        ],
+        [
+          325,
+          385.0
+        ],
+        [
+          330,
+          384.42
         ]
       ],
       "spark_base": 384.24
@@ -2457,24 +2529,24 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC",
-      "long_name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "long_name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NasdaqGS",
-      "price": 151.27,
+      "price": 151.94,
       "prev_close": 150.34,
-      "change": 0.93,
-      "change_pct": 0.62,
-      "quote_time_et": "2026-12-30 14:45 ET",
+      "change": 1.6,
+      "change_pct": 1.06,
+      "quote_time_et": "2026-12-30 15:00 ET",
       "market_state": "REGULAR",
       "stats": {
         "open": 152.93,
         "day_high": 154.88,
         "day_low": 147.71,
-        "volume": 75510315.0,
+        "volume": 77728089.0,
         "avg_volume": 217312618.0,
         "high_52w": 161.87,
         "low_52w": 73.85,
-        "market_cap": 2021972115456.0,
+        "market_cap": 2030927740928.0,
         "net_assets": null,
         "quote_type": "EQUITY"
       },
@@ -2596,7 +2668,7 @@
         ],
         [
           140,
-          152.54
+          152.55
         ],
         [
           145,
@@ -2736,7 +2808,19 @@
         ],
         [
           315,
-          151.31
+          151.48
+        ],
+        [
+          320,
+          152.04
+        ],
+        [
+          325,
+          152.16
+        ],
+        [
+          330,
+          151.92
         ]
       ],
       "spark_base": 150.34
@@ -3009,6 +3093,18 @@
         ],
         [
           315,
+          -0.0
+        ],
+        [
+          320,
+          -0.0
+        ],
+        [
+          325,
+          -0.0
+        ],
+        [
+          330,
           -0.0
         ]
       ],
