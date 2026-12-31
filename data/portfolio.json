@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "generated_at_et": "2026-12-30 16:40:29 ET",
-  "generated_at_iso": "2026-12-30T16:40:29-05:00",
+  "generated_at_et": "2026-12-30 20:21:23 ET",
+  "generated_at_iso": "2026-12-30T20:21:23-05:00",
   "trade_date": "2026-12-30",
   "quotes_as_of_et": "2026-12-30 16:00 ET",
-  "market_state": "POST",
-  "market_label": "After hours",
+  "market_state": "POSTPOST",
+  "market_label": "Closed (after hours)",
   "delay_note": "Prices may be delayed ~15 minutes. Tracking only - not financial advice.",
   "account": {
     "total": 14027.63,
@@ -21,10 +21,10 @@
       "stale": false,
       "session": "post-market",
       "session_label": "After hours",
-      "total": 14039.31,
+      "total": 14015.99,
       "close_total": 14027.63,
-      "change": 11.68,
-      "change_pct": 0.08,
+      "change": -11.64,
+      "change_pct": -0.08,
       "option_liability": 0.0,
       "cash": 832.63,
       "positions": [
@@ -32,24 +32,24 @@
           "symbol": "SPCX",
           "shares": 7.0,
           "close": 151.0,
-          "ext_price": 150.9,
-          "value": 1056.3,
-          "change": -0.7,
-          "change_pct": -0.07
+          "ext_price": 150.48,
+          "value": 1053.36,
+          "change": -3.64,
+          "change_pct": -0.34
         },
         {
           "symbol": "UPRO",
           "shares": 100.0,
           "close": 121.38,
-          "ext_price": 121.5,
-          "value": 12150.38,
-          "change": 12.38,
-          "change_pct": 0.1
+          "ext_price": 121.3,
+          "value": 12130.0,
+          "change": -8.0,
+          "change_pct": -0.07
         }
       ],
-      "quote_time_et": "2026-12-30 16:40 ET",
-      "as_of_et": "2026-12-30 16:40:29 ET",
-      "as_of_iso": "2026-12-30T16:40:29-05:00",
+      "quote_time_et": "2026-12-30 19:59 ET",
+      "as_of_et": "2026-12-30 20:21:23 ET",
+      "as_of_iso": "2026-12-30T20:21:23-05:00",
       "note": "Stocks at extended-hours prices. Options don't trade after hours, so the call stays at its 4:00 PM mark."
     }
   },
@@ -71,9 +71,9 @@
       "day_change_pct": -2.27,
       "value": 1057.0,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "price_source": "regular-session close",
-      "ext_price": 150.9,
+      "ext_price": 150.48,
       "ext_label": "post-market",
       "share_pct": 7.54
     },
@@ -94,9 +94,9 @@
       "day_change_pct": -2.71,
       "value": 12138.0,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "price_source": "regular-session close",
-      "ext_price": 121.5,
+      "ext_price": 121.3,
       "ext_label": "post-market",
       "share_pct": 86.53
     }
@@ -625,7 +625,7 @@
           "bid": 4.3,
           "ask": 6.3,
           "last": 4.9,
-          "iv": 0.4854,
+          "iv": 0.5002,
           "oi": 5.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-18 10:03 ET",
@@ -638,7 +638,7 @@
           "bid": 4.3,
           "ask": 5.9,
           "last": 4.35,
-          "iv": 0.4988,
+          "iv": 0.5142,
           "oi": 894.0,
           "volume": 33.0,
           "last_trade_et": "2026-12-30 14:44 ET",
@@ -651,7 +651,7 @@
           "bid": 3.2,
           "ask": 5.1,
           "last": 6.5,
-          "iv": 0.4705,
+          "iv": 0.485,
           "oi": 11.0,
           "volume": 2.0,
           "last_trade_et": "2026-12-29 12:54 ET",
@@ -664,7 +664,7 @@
           "bid": 3.0,
           "ask": 4.5,
           "last": 3.7,
-          "iv": 0.4586,
+          "iv": 0.4728,
           "oi": 39.0,
           "volume": 1.0,
           "last_trade_et": "2026-12-30 15:34 ET",
@@ -677,7 +677,7 @@
           "bid": 2.55,
           "ask": 3.7,
           "last": 3.6,
-          "iv": 0.4243,
+          "iv": 0.4375,
           "oi": 47.0,
           "volume": 4.0,
           "last_trade_et": "2026-12-30 11:26 ET",
@@ -691,7 +691,7 @@
       "ask": 5.1,
       "mid": 4.15,
       "last": 6.5,
-      "iv": 0.4705,
+      "iv": 0.485,
       "oi": 11.0,
       "volume": 2.0,
       "last_trade_et": "2026-12-29 12:54 ET",
@@ -743,12 +743,12 @@
       "change": -3.5,
       "change_pct": -2.27,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 154.49,
         "day_high": 155.24,
         "day_low": 148.19,
-        "volume": 87167389.0,
+        "volume": 94127011.0,
         "avg_volume": 105861872.0,
         "high_52w": 225.64,
         "low_52w": 104.83,
@@ -1086,12 +1086,12 @@
       "change": -3.38,
       "change_pct": -2.71,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 124.81,
         "day_high": 125.1,
         "day_low": 120.03,
-        "volume": 2209544.0,
+        "volume": 2218594.0,
         "avg_volume": 2710538.0,
         "high_52w": 158.63,
         "low_52w": 88.15,
@@ -1429,12 +1429,12 @@
       "change": -3.44,
       "change_pct": -2.46,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 140.39,
         "day_high": 140.48,
         "day_low": 135.24,
-        "volume": 153690037.0,
+        "volume": 156153949.0,
         "avg_volume": 235003253.0,
         "high_52w": 243.37,
         "low_52w": 118.25,
@@ -1772,12 +1772,12 @@
       "change": -2.15,
       "change_pct": -0.78,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 274.22,
         "day_high": 275.43,
         "day_low": 269.94,
-        "volume": 23776091.0,
+        "volume": 24244334.0,
         "avg_volume": 42901240.0,
         "high_52w": 287.2,
         "low_52w": 196.0,
@@ -2099,7 +2099,7 @@
         ],
         [
           385,
-          271.7
+          271.71
         ]
       ],
       "spark_base": 273.99
@@ -2115,12 +2115,12 @@
       "change": 0.11,
       "change_pct": 0.1,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 115.51,
         "day_high": 116.26,
         "day_low": 114.84,
-        "volume": 2580425.0,
+        "volume": 2597618.0,
         "avg_volume": 3419351.0,
         "high_52w": 117.92,
         "low_52w": 76.55,
@@ -2458,12 +2458,12 @@
       "change": 3.3,
       "change_pct": 0.86,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 388.0,
         "day_high": 390.5,
         "day_low": 382.33,
-        "volume": 18699364.0,
+        "volume": 19469277.0,
         "avg_volume": 35037577.0,
         "high_52w": 458.34,
         "low_52w": 297.38,
@@ -2793,20 +2793,20 @@
     "ANT": {
       "symbol": "ANT",
       "kind": "stock",
-      "name": "Anthropic, PBC",
-      "long_name": "Anthropic, PBC",
+      "name": "Anthropic, PBC Class A Common Stock",
+      "long_name": "Anthropic, PBC Class A Common Stock",
       "exchange": "NasdaqGS",
       "price": 153.37,
       "prev_close": 150.34,
       "change": 3.03,
       "change_pct": 2.02,
       "quote_time_et": "2026-12-30 16:00 ET",
-      "market_state": "POST",
+      "market_state": "POSTPOST",
       "stats": {
         "open": 152.93,
         "day_high": 154.88,
         "day_low": 147.71,
-        "volume": 101881965.0,
+        "volume": 111887166.0,
         "avg_volume": 217312618.0,
         "high_52w": 161.87,
         "low_52w": 73.85,
@@ -2932,7 +2932,7 @@
         ],
         [
           140,
-          152.54
+          152.55
         ],
         [
           145,
@@ -3128,7 +3128,7 @@
         ],
         [
           385,
-          153.48
+          153.46
         ]
       ],
       "spark_base": 150.34
@@ -3466,7 +3466,7 @@
   },
   "caveats": [
     "UPRO Dec 18 2026 $125 call: Option has expired - update data/holdings.json (assigned or expired worthless).",
-    "Market not in regular session (After hours): stocks valued at the regular-session close; extended-hours quotes are not used.",
+    "Market not in regular session (Closed (after hours)): stocks valued at the regular-session close; extended-hours quotes are not used.",
     "Quotes from Yahoo Finance via yfinance (free, unofficial) and may be delayed ~15 minutes."
   ]
 }
