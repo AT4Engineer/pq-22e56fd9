@@ -1465,9 +1465,9 @@
   },
   {
     "date": "2026-12-31",
-    "total": 13588.81,
-    "day_change": -438.82,
-    "day_change_pct": -3.13,
+    "total": 13551.46,
+    "day_change": -476.17,
+    "day_change_pct": -3.39,
     "cash": 832.63,
     "option_liability": 0.0,
     "option_mark": 0.0,
@@ -1477,14 +1477,14 @@
     "quote_reused": false,
     "positions": {
       "SPCX": {
-        "value": 1046.19,
-        "day_pct": -1.02
+        "value": 1051.61,
+        "day_pct": -0.51
       },
       "UPRO": {
-        "value": 11710.0,
-        "day_pct": -3.53
+        "value": 11667.22,
+        "day_pct": -3.88
       }
     },
-    "updated_et": "2026-12-31 11:45:28 ET"
+    "updated_et": "2026-12-31 12:15:41 ET"
   }
 ]
